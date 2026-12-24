@@ -1,10 +1,18 @@
 # Source catalog
 
-Official Wizards of the Coast publications that may contribute spells to this project.
+Publications that may contribute spells to this project.
 
-## Working assumption
+## Inclusion rule
 
-Until a row is marked excluded, assume spells from **all official WotC publications** are in scope. A few sourcebooks may be ruled out later. Custom and homebrew sources stay out.
+Decision (Magnus Vortex, 2026-12-24):
+
+- In scope: all official non-partnered WotC books.
+- Treated as official even though third-party: early Critical Role books.
+- Undecided: later Critical Role books. How many later books exist, and whether those later books are in, is still undecided.
+- Undecided: World of Warcraft sources, mainly because of suspected power creep.
+- Undecided: Acquisitions Incorporated.
+
+Until a row is marked excluded, assume spells from in-scope publications are in scope. Custom and homebrew sources stay out.
 
 This catalog is empty on purpose. Fill it during research. Do not treat a missing row as a decision to exclude a book.
 
@@ -32,5 +40,5 @@ No exclusions have been recorded.
 
 ## Catalog notes
 
-- Which publications count as official WotC for this project is itself a research question. See [`open-questions.md`](open-questions.md).
+- The inclusion rule above records the 2026-12-24 decision in [`open-questions.md`](open-questions.md). Later Critical Role books, World of Warcraft sources, and Acquisitions Incorporated stay marked undecided until a later decision.
 - If a spell appears in more than one book, note the printings in [`spell-corpus.md`](spell-corpus.md) rather than duplicating the spell as separate designs unless research shows they differ.
