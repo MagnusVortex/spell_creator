@@ -65,6 +65,21 @@ The long-term goal is easy custom spell creation. Leave this question open until
 
 Add new questions below as research proceeds.
 
-###
+### Should D&D Beyond Drops spells stay in the corpus?
+
+Drops are official Wizards of the Coast 5.5e digital releases. The first source-catalog pass did not give them a row. The corpus currently records 15 unique Drops spells as a catalog gap.
 
 - Answer:
+
+### Are Summon Dragon and Summon Draconic Spirit the same spell?
+
+The 2024 Player's Handbook lists Summon Dragon as new to that book. Fizban's Treasury of Dragons published Summon Draconic Spirit. The official 2024 terminology table retrieved for this project does not map one name to the other.
+
+- Answer:
+
+### Should creature-list and subclass-list appearances count as reprints?
+
+Some books tag existing spells because a creature, feat, or subclass uses them. The corpus records those tags as appearances. It does not treat an appearance alone as a new description printing.
+
+- Answer:
+

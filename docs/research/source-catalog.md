@@ -28,7 +28,7 @@ A missing row is not a decision to exclude a book. The five titles that were pre
 - `excluded` — ruled out; also add a line under Exclusions
 - `uncertain` — listed, but edition, partnership, spell content, or publication status is not settled
 
-The corpus is not built yet, so `included` does not mean the spells have been entered in [`spell-corpus.md`](spell-corpus.md).
+The spell lists are in [`spell-index.md`](spell-index.md) and [`spell-printings.md`](spell-printings.md). `included` does not by itself mean every creature-list appearance has been transcribed.
 
 ## Contains-spells values
 
@@ -216,5 +216,6 @@ Years below are the publication years used in the tables. A day is given only wh
 - On 2026-12-24 research resolved the five previously uncertain titles. Astarion's Book of Hungers, Netheril's Fall, and Lorwyn: First Light are included. D&D Encounters: Deadmines Dungeon is included for research with the other World of Warcraft sources.
 - Monstrous Compendium Volume 3: Minecraft Creatures is out. Decision: Magnus Vortex, 2026-12-24.
 - Research needs to record whether each spell has been reprinted, because reprints determine legacy versus current.
-- If a spell appears in more than one book, note the printings in [`spell-corpus.md`](spell-corpus.md) rather than duplicating the spell as separate designs unless research shows they differ.
+- If a spell appears in more than one book, note the printings in [`spell-printings.md`](spell-printings.md) rather than duplicating the spell as separate designs unless research shows they differ.
+- D&D Beyond Drops are official 5.5e digital releases with unique spells. They were not given a catalog row in the first catalog pass. The corpus records them as a catalog gap.
 - Do not copy spell text into this catalog.

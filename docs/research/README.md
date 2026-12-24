@@ -1,6 +1,6 @@
 # Research
 
-This folder holds notes for the research phase. The source catalog has been started; the spell corpus and balance findings have not.
+This folder holds notes for the research phase. The source catalog and spell corpus lists are filled; balance findings have not been started.
 
 Read [`../project-goals.md`](../project-goals.md) and [`../roadmap.md`](../roadmap.md) first.
 
@@ -18,7 +18,9 @@ Read [`../project-goals.md`](../project-goals.md) and [`../roadmap.md`](../roadm
 | File | Use |
 | --- | --- |
 | [`source-catalog.md`](source-catalog.md) | Official publications, inclusion status, and exclusions |
-| [`spell-corpus.md`](spell-corpus.md) | How the official spell set will be recorded; empty until research fills it |
+| [`spell-corpus.md`](spell-corpus.md) | How the official spell set is recorded, with counts and gaps |
+| [`spell-index.md`](spell-index.md) | One row per spell: name, level, school, current source, reprint status |
+| [`spell-printings.md`](spell-printings.md) | One row per spell per source, with legacy and current tags |
 | [`balance-dimensions.md`](balance-dimensions.md) | Dimensions to study later; no formulas or findings yet |
 | [`open-questions.md`](open-questions.md) | Unresolved questions for research and analysis |
 
