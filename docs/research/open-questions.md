@@ -39,9 +39,9 @@ The source rule is official WotC publications. Playtest and unofficial-preview m
 
 ### What does "balanced" mean for a custom spell?
 
-For example: comparable to official spells of the same level and role, or some other standard. Not chosen yet.
+For this first exercise, balanced means comparable to official spells of the same level. The 5e work should focus on comparisons and stay true to the power scale 5e implements. The definition may change later.
 
-- Answer:
+- Answer: Magnus Vortex, 2026-12-24. For this first exercise, balanced means comparable to official spells of the same level. The 5e work should focus on comparisons and stay true to the power scale 5e implements. The definition of balanced may change later.
 
 ### Which balance dimensions matter most?
 
