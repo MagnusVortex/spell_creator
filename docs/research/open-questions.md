@@ -20,7 +20,7 @@ The working assumption is to include all official WotC publications. A few may b
 
 5.5e is the rules focus. Some spells were revised in 2024; others appear only in earlier books.
 
-- Answer:
+- Answer: Magnus Vortex, 2026-12-24. Pull both 2014 and 2024 printings. Tag the older versions as legacy, so analysis can compare them.
 
 ### How should reprints and renamed spells be recorded?
 

@@ -4,12 +4,12 @@ Working notes for the official spell set. This file is a template ready for rese
 
 ## Purpose
 
-During research, record which official spells exist, where they are published, and which printing is the reference for 5.5e work. Analysis will use this corpus later. Do not invent entries.
+During research, record which official spells exist, where they are published, and both 2014 and 2024 printings when both exist. Analysis will use this corpus later. Do not invent entries.
 
 ## Rules for entries
 
 - Official Wizards of the Coast publications only.
-- One row per spell identity used for 5.5e work. If a 2014 printing and a 2024 printing differ, say so in Notes and follow the decision recorded in [`open-questions.md`](open-questions.md).
+- Pull both 2014 and 2024 printings of a spell. Tag older versions as legacy so analysis can compare them. Follow the decision recorded in [`open-questions.md`](open-questions.md).
 - Store bibliographic metadata and short original notes. Do not paste copyrighted spell text.
 - Leave mechanical fields blank until they are taken from the cited source.
 
@@ -17,12 +17,12 @@ During research, record which official spells exist, where they are published, a
 
 - Catalog of publications: not started ([`source-catalog.md`](source-catalog.md))
 - Spell list: not started
-- Reference printing rule for 5.5e: not decided
+- Printing rule: pull both 2014 and 2024 printings; tag older versions as legacy (Magnus Vortex, 2026-12-24)
 
 ## Spell index
 
-| Spell name | Level | School | Source publication | Reference printing | Notes |
-| --- | --- | --- | --- | --- | --- |
+| Spell name | Level | School | Source publication | Printing | Legacy | Notes |
+| --- | --- | --- | --- | --- | --- | --- |
 
 The index is empty. Add rows only from official sources.
 
@@ -34,7 +34,8 @@ Copy this block into a separate file under `docs/research/` when a spell needs m
 # Spell name
 
 - Source:
-- Reference printing:
+- Printing:
+- Legacy: yes / no
 - Level:
 - School:
 - Casting time:
