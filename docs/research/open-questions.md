@@ -27,7 +27,7 @@ The working assumption is to include all official WotC publications. A few may b
 A spell may appear in several publications with the same or different text.
 
 - Note for later research (Magnus Vortex, 2026-12-24): record whether each spell has been reprinted, because reprints determine legacy versus current.
-- Answer:
+- Answer: Magnus Vortex, 2026-12-24. Follow official guidance on spell identity. A spell is identified by name. Same name means the same spell, even if the text changed. Later same-name text is the current version. Older text is legacy. A different name is usually a different spell, except official renames (for example Branding Smite to Shining Smite, Feeblemind to Befuddlement), which stay one spell. Record both names.
 
 ### Is playtest or unofficial-preview material in scope?
 
