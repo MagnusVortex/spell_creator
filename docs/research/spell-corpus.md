@@ -79,9 +79,13 @@ Tal'Dorei Campaign Setting (2017) is in research. No unique new spell names were
 
 D&D Beyond Drops are in scope. Decision: Magnus Vortex, 2026-12-24. The corpus records 15 unique Drops spells, plus a tag for Armor of Agathys. Those printings are tagged `included`.
 
-## Catalog gaps recorded in the corpus
+Dungeon Masters: Living Spells Play-Along Pack is in scope. Decision: Magnus Vortex, 2026-12-24. The pack's Friends tag is recorded as an appearance of the existing Friends cantrip.
 
-Dungeon Masters: Living Spells Play-Along Pack tagged Friends. That pack was not in the source catalog.
+## Local description cache
+
+Official spell descriptions are cached locally for analysis at `local/spell-description-cache/`. That directory is gitignored. Tracked docs do not contain spell text.
+
+Cache coverage on 2026-12-24: 702 of 1054 needed name-and-edition descriptions. Sources used: Basic Rules and SRD texts already retrieved, 2024 Free Rules, Elemental Evil Player's Companion, and public D&D Beyond spell pages. 352 descriptions were not cached because the public D&D Beyond page redirected to the marketplace. Those missing descriptions are mostly Player's Handbook exclusives, expansion spells, dunamancy, Drops, and other paid digital spells.
 
 ## Gaps and uncertain facts
 

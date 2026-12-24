@@ -977,7 +977,7 @@ Do not treat this table as copied rules text. Level and school are bibliographic
 | Freezing Trap | Freezing Trap |  | 1 | Evocation | Dungeons & Dragons: World of Warcraft | 5.5e (2024) | no | yes | no | included-research | D&D Beyond listing |
 | Friends | Friends |  | Cantrip | Enchantment | Player's Handbook (2014) | 5e (2014) | yes | no | yes | included | D&D Beyond listing |
 | Friends | Friends |  | Cantrip | Enchantment | Player's Handbook (2024) | 5.5e (2024) | no | yes | yes | included | D&D Beyond listing |
-| Friends | Friends |  | Cantrip | Enchantment | Dungeon Masters: Living Spells Play-Along Pack | 5.5e (2024) | no | no | yes | catalog-gap | appearance; D&D Beyond listing; catalog gap |
+| Friends | Friends |  | Cantrip | Enchantment | Dungeon Masters: Living Spells Play-Along Pack | 5.5e (2024) | no | no | yes | included | appearance; D&D Beyond listing |
 | Frost Fingers | Frost Fingers |  | 1 | Evocation | Icewind Dale: Rime of the Frostmaiden | 5e (2014) | no | yes | no | included | D&D Beyond listing |
 | Frost Nova | Frost Nova |  | 1 | Evocation | Dungeons & Dragons: World of Warcraft | 5.5e (2024) | no | yes | no | included-research | D&D Beyond listing |
 | Frostbite | Frostbite |  | Cantrip | Evocation | Elemental Evil Player's Companion | 5e (2014) | yes | no | yes | included | D&D Beyond listing |

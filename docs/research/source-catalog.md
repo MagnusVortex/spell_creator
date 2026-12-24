@@ -17,6 +17,7 @@ Decision (Magnus Vortex, 2026-12-24):
 - Out of scope: playtest and unofficial-preview material.
 - Monstrous Compendium Volume 3: Minecraft Creatures is out. (Magnus Vortex, 2026-12-24)
 - D&D Beyond Drops are in scope. (Magnus Vortex, 2026-12-24)
+- Dungeon Masters: Living Spells Play-Along Pack is in scope. (Magnus Vortex, 2026-12-24)
 
 Until a row is marked excluded, assume spells from in-scope publications are in scope. Custom, homebrew, playtest, and unofficial-preview sources stay out.
 
@@ -103,6 +104,7 @@ One row per publication. Official titles are used. Year citations are in Year so
 | Arcana Unleashed: Deadfall | Wizards of the Coast | 2026 | 5.5e (2024) | uncertain | included | Official product copy lists the adventure, gazetteer, creatures, and magic items. Spells are not listed. [D&D Beyond](https://www.dndbeyond.com/posts/2203-everything-you-need-to-know-about-arcana-unleashed) |
 | World of Warcraft: Icecrown Citadel | Wizards of the Coast | 2026 | 5.5e (2024) | uncertain | included-research | Digital adventure with the Icecrown Citadel map pack. Product copy lists magic items, not spells. Re-evaluate with other World of Warcraft sources. [D&D Beyond](https://www.dndbeyond.com/sources/dnd/icc) |
 | D&D Encounters: Deadmines Dungeon | Wizards of the Coast | 2026 | 5.5e (2024) | no | included-research | Separate official organized-play adventure. D&D Beyond also lists it as World of Warcraft: Deadmines Dungeon. Product copy lists sessions and maps, not spells. Re-evaluate with other World of Warcraft sources. [WPN](https://wpn.wizards.com/en/news/dnd-organized-play-season-of-champions); [D&D Beyond marketplace](https://marketplace.dndbeyond.com/BB_Collection_WoW/3T2GOH3) |
+| Dungeon Masters: Living Spells Play-Along Pack | Wizards of the Coast | 2026 | 5.5e (2024) | yes | included | Official D&D Beyond play-along pack. Arcane Infiltrator grants Friends. The corpus records that Friends tag as an appearance, not a new spell. In scope. Decision: Magnus Vortex, 2026-12-24. [D&D Beyond claim page](https://www.dndbeyond.com/claim/source/dungeon-masters-living-spells-play-along-pack); [D&D Beyond article](https://www.dndbeyond.com/posts/2206-choose-your-magical-faction-with-9-of-the-new) |
 
 ### Critical Role books treated as official for research
 
@@ -210,6 +212,7 @@ Years below are the publication years used in the tables. A day is given only wh
 - Princes of the Apocalypse, 7 April 2015: Arcane Eye. The year is 2015.
 - Starter Set, 15 July 2014: Wikipedia rulebooks page and Arcane Eye.
 - D&D Beyond Drops, 7 May 2026 launch: [D&D Beyond](https://www.dndbeyond.com/posts/2156-introducing-d-d-beyond-drops-a-growing-content). Later monthly drops continued through 2026.
+- Dungeon Masters: Living Spells Play-Along Pack, 2026: secondary report dates a public write-up to 9 July 2026; the official claim page does not state a day. The year is 2026. [D&D Beyond claim page](https://www.dndbeyond.com/claim/source/dungeon-masters-living-spells-play-along-pack).
 
 ## Catalog notes
 
@@ -221,4 +224,5 @@ Years below are the publication years used in the tables. A day is given only wh
 - Research needs to record whether each spell has been reprinted, because reprints determine legacy versus current.
 - If a spell appears in more than one book, note the printings in [`spell-printings.md`](spell-printings.md) rather than duplicating the spell as separate designs unless research shows they differ.
 - D&D Beyond Drops are in scope. Decision: Magnus Vortex, 2026-12-24. The corpus tags those spells `included`.
+- Dungeon Masters: Living Spells Play-Along Pack is in scope. Decision: Magnus Vortex, 2026-12-24. The corpus records its Friends tag as an appearance.
 - Do not copy spell text into this catalog.

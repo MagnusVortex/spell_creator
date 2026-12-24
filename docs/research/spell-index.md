@@ -274,7 +274,7 @@ Printing details are in [`spell-printings.md`](spell-printings.md).
 | Freedom of the Waves |  | 3 | Conjuration | Tal'Dorei Campaign Setting Reborn | 5e (2014) | no | Tal'Dorei Campaign Setting Reborn | includes research source |
 | Freedom of the Winds |  | 5 | Abjuration | Tal'Dorei Campaign Setting Reborn | 5e (2014) | no | Tal'Dorei Campaign Setting Reborn | includes research source |
 | Freezing Trap |  | 1 | Evocation | Dungeons & Dragons: World of Warcraft | 5.5e (2024) | no | Dungeons & Dragons: World of Warcraft | includes research source |
-| Friends |  | Cantrip | Enchantment | Player's Handbook (2024) | 5.5e (2024) | yes | Player's Handbook (2014); Player's Handbook (2024); Dungeon Masters: Living Spells Play-Along Pack | includes catalog-gap source |
+| Friends |  | Cantrip | Enchantment | Player's Handbook (2024) | 5.5e (2024) | yes | Player's Handbook (2014); Player's Handbook (2024); Dungeon Masters: Living Spells Play-Along Pack | Living Spells tag is an appearance |
 | Frost Fingers |  | 1 | Evocation | Icewind Dale: Rime of the Frostmaiden | 5e (2014) | no | Icewind Dale: Rime of the Frostmaiden |  |
 | Frost Nova |  | 1 | Evocation | Dungeons & Dragons: World of Warcraft | 5.5e (2024) | no | Dungeons & Dragons: World of Warcraft | includes research source |
 | Frostbite |  | Cantrip | Evocation | Xanathar's Guide to Everything | 5e (2014) | yes | Elemental Evil Player's Companion; Princes of the Apocalypse; Xanathar's Guide to Everything |  |

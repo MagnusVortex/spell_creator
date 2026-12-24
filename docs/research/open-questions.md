@@ -71,6 +71,12 @@ Drops are official Wizards of the Coast 5.5e digital releases. The first source-
 
 - Answer: Magnus Vortex, 2026-12-24. D&D Beyond Drops are in scope. Add them to the source catalog. In the spell corpus, those spells are included.
 
+### Should Dungeon Masters: Living Spells Play-Along Pack stay in the corpus?
+
+The pack is an official D&D Beyond play-along release. D&D Beyond tagged Friends to it. The first catalog pass treated that tag as a catalog gap.
+
+- Answer: Magnus Vortex, 2026-12-24. Include Dungeon Masters: Living Spells Play-Along Pack. Record its version of Friends as an appearance. Add the pack to the source catalog.
+
 ### Are Summon Dragon and Summon Draconic Spirit the same spell?
 
 The 2024 Player's Handbook lists Summon Dragon as new to that book. Fizban's Treasury of Dragons published Summon Draconic Spirit. The official 2024 terminology table retrieved for this project does not map one name to the other.

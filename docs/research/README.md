@@ -29,3 +29,4 @@ Read [`../project-goals.md`](../project-goals.md) and [`../roadmap.md`](../roadm
 - Application code
 - Homebrew spells or unofficial balance guides as sources
 - Copied spell descriptions from WotC books or digital products
+- The local spell-description cache under `local/spell-description-cache/`, which stays gitignored
