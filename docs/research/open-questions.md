@@ -51,9 +51,9 @@ See [`balance-dimensions.md`](balance-dimensions.md). Known dimensions are liste
 
 ### What should a user be able to do in the first prototype?
 
-The long-term goal is easy custom spell creation. The first prototype's scope is undecided.
+The long-term goal is easy custom spell creation. Leave this question open until the spell data is satisfactory. Do not choose a prototype scope yet.
 
-- Answer:
+- Answer: Magnus Vortex, 2026-12-24. Leave the first-prototype question open until the spell data is satisfactory. Do not choose a prototype scope.
 
 ## Other questions
 
