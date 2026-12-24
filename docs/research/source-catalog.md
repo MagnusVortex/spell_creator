@@ -9,7 +9,7 @@ Decision (Magnus Vortex, 2026-12-24):
 - In scope: all official non-partnered WotC books.
 - Treated as official even though third-party: early Critical Role books.
 - Undecided: later Critical Role books. How many later books exist, and whether those later books are in, is still undecided.
-- Undecided: World of Warcraft sources, mainly because of suspected power creep.
+- In scope for research: World of Warcraft sources. After the exhaustive spell list exists, sources can be removed during analysis.
 - Undecided: Acquisitions Incorporated.
 
 Until a row is marked excluded, assume spells from in-scope publications are in scope. Custom and homebrew sources stay out.
@@ -40,5 +40,5 @@ No exclusions have been recorded.
 
 ## Catalog notes
 
-- The inclusion rule above records the 2026-12-24 decision in [`open-questions.md`](open-questions.md). Later Critical Role books, World of Warcraft sources, and Acquisitions Incorporated stay marked undecided until a later decision.
+- The inclusion rule above records the 2026-12-24 decision in [`open-questions.md`](open-questions.md). Later Critical Role books and Acquisitions Incorporated stay marked undecided until a later decision. World of Warcraft sources are included in research and may be removed during analysis after the exhaustive spell list exists.
 - If a spell appears in more than one book, note the printings in [`spell-corpus.md`](spell-corpus.md) rather than duplicating the spell as separate designs unless research shows they differ.

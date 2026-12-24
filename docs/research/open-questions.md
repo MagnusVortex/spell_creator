@@ -8,7 +8,7 @@ Questions for research and analysis. Answers go here only after they are decided
 
 Core rulebooks, supplements, adventures, digital-only releases, and organized-play material may not all belong in the same set.
 
-- Answer: Magnus Vortex, 2026-12-24. In scope: all official non-partnered WotC books. Early Critical Role books are treated as official even though they are third-party. How many later Critical Role books exist, and whether those later books are in, is still undecided. World of Warcraft sources are undecided, mainly because of suspected power creep. Acquisitions Incorporated is undecided.
+- Answer: Magnus Vortex, 2026-12-24. In scope: all official non-partnered WotC books. Early Critical Role books are treated as official even though they are third-party. How many later Critical Role books exist, and whether those later books are in, is still undecided. World of Warcraft sources are included in research. After the exhaustive spell list exists, sources can be removed during analysis. Acquisitions Incorporated is undecided.
 
 ### Should any sourcebooks be excluded?
 
