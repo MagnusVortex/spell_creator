@@ -31,9 +31,9 @@ A spell may appear in several publications with the same or different text.
 
 ### Is playtest or unofficial-preview material in scope?
 
-The source rule is official WotC publications. Whether preview or playtest documents count is undecided.
+The source rule is official WotC publications. Playtest and unofficial-preview material are out of scope.
 
-- Answer:
+- Answer: Magnus Vortex, 2026-12-24. Playtest and unofficial-preview material are out of scope.
 
 ## Balance and later tooling
 
