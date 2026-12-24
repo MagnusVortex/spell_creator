@@ -1,0 +1,63 @@
+# Open questions
+
+Questions for research and analysis. Answers go here only after they are decided and sourced. Until then, leave the Answer field blank.
+
+## Sources and corpus
+
+### Which publications count as official WotC for this project?
+
+Core rulebooks, supplements, adventures, digital-only releases, and organized-play material may not all belong in the same set.
+
+- Answer:
+
+### Should any sourcebooks be excluded?
+
+The working assumption is to include all official WotC publications. A few may be ruled out later.
+
+- Answer:
+
+### How should 2014 and 2024 printings of the same spell be treated?
+
+5.5e is the rules focus. Some spells were revised in 2024; others appear only in earlier books.
+
+- Answer:
+
+### How should reprints and renamed spells be recorded?
+
+A spell may appear in several publications with the same or different text.
+
+- Answer:
+
+### Is playtest or unofficial-preview material in scope?
+
+The source rule is official WotC publications. Whether preview or playtest documents count is undecided.
+
+- Answer:
+
+## Balance and later tooling
+
+### What does "balanced" mean for a custom spell?
+
+For example: comparable to official spells of the same level and role, or some other standard. Not chosen yet.
+
+- Answer:
+
+### Which balance dimensions matter most?
+
+See [`balance-dimensions.md`](balance-dimensions.md). Priority is undecided.
+
+- Answer:
+
+### What should a user be able to do in the first prototype?
+
+The long-term goal is easy custom spell creation. The first prototype's scope is undecided.
+
+- Answer:
+
+## Other questions
+
+Add new questions below as research proceeds.
+
+###
+
+- Answer:
