@@ -1,6 +1,6 @@
 # Research
 
-This folder holds notes for the research phase. The templates below are ready to fill; the study itself has not started.
+This folder holds notes for the research phase. The source catalog has been started; the spell corpus and balance findings have not.
 
 Read [`../project-goals.md`](../project-goals.md) and [`../roadmap.md`](../roadmap.md) first.
 

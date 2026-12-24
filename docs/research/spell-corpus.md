@@ -16,7 +16,7 @@ During research, record which official spells exist, where they are published, a
 
 ## Corpus status
 
-- Catalog of publications: not started ([`source-catalog.md`](source-catalog.md))
+- Catalog of publications: filled in [`source-catalog.md`](source-catalog.md); spell list not started
 - Spell list: not started
 - Printing rule: pull both 2014 and 2024 printings; tag older versions as legacy (Magnus Vortex, 2026-12-24)
 - Identity rule: same name is the same spell; official renames stay one spell and both names are recorded (Magnus Vortex, 2026-12-24)
