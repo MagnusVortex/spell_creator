@@ -8,7 +8,7 @@ Questions for research and analysis. Answers go here only after they are decided
 
 Core rulebooks, supplements, adventures, digital-only releases, and organized-play material may not all belong in the same set.
 
-- Answer: Magnus Vortex, 2026-12-24. In scope: all official non-partnered WotC books, including Explorer's Guide to Wildemount and Call of the Netherdeep. Early Critical Role books are treated as official even though they are third-party. Tal'Dorei Campaign Setting (2017) and Tal'Dorei Campaign Setting Reborn (2022) are included in research and will probably be cut during analysis. World of Warcraft sources are included in research. After the exhaustive spell list exists, sources can be removed during analysis. Acquisitions Incorporated is undecided. Candela Obscura and Daggerheart are not 5e and are not 5e spell sources.
+- Answer: Magnus Vortex, 2026-12-24. In scope: all official non-partnered WotC books, including Explorer's Guide to Wildemount and Call of the Netherdeep. Early Critical Role books are treated as official even though they are third-party. Tal'Dorei Campaign Setting (2017) and Tal'Dorei Campaign Setting Reborn (2022) are included in research and will probably be cut during analysis. World of Warcraft sources and Acquisitions Incorporated are included in research and re-evaluated during analysis. After the exhaustive spell list exists, sources can be removed during analysis. Candela Obscura and Daggerheart are not 5e and are not 5e spell sources.
 
 ### Should any sourcebooks be excluded?
 
