@@ -6,11 +6,12 @@ Publications that may contribute spells to this project.
 
 Decision (Magnus Vortex, 2026-12-24):
 
-- In scope: all official non-partnered WotC books.
+- In scope: all official non-partnered WotC books, including Explorer's Guide to Wildemount and Call of the Netherdeep.
 - Treated as official even though third-party: early Critical Role books.
-- Undecided: later Critical Role books. How many later books exist, and whether those later books are in, is still undecided.
+- In scope for research: Tal'Dorei Campaign Setting (2017) and Tal'Dorei Campaign Setting Reborn (2022). These will probably be cut during analysis.
 - In scope for research: World of Warcraft sources. After the exhaustive spell list exists, sources can be removed during analysis.
 - Undecided: Acquisitions Incorporated.
+- Not 5e spell sources: Candela Obscura and Daggerheart.
 
 Until a row is marked excluded, assume spells from in-scope publications are in scope. Custom and homebrew sources stay out.
 
@@ -40,5 +41,6 @@ No exclusions have been recorded.
 
 ## Catalog notes
 
-- The inclusion rule above records the 2026-12-24 decision in [`open-questions.md`](open-questions.md). Later Critical Role books and Acquisitions Incorporated stay marked undecided until a later decision. World of Warcraft sources are included in research and may be removed during analysis after the exhaustive spell list exists.
+- The inclusion rule above records the 2026-12-24 decisions in [`open-questions.md`](open-questions.md). Acquisitions Incorporated stays marked undecided until a later decision. World of Warcraft sources are included in research and may be removed during analysis after the exhaustive spell list exists.
+- Research needs to record whether each spell has been reprinted, because reprints determine legacy versus current.
 - If a spell appears in more than one book, note the printings in [`spell-corpus.md`](spell-corpus.md) rather than duplicating the spell as separate designs unless research shows they differ.
