@@ -45,9 +45,9 @@ For this first exercise, balanced means comparable to official spells of the sam
 
 ### Which balance dimensions matter most?
 
-See [`balance-dimensions.md`](balance-dimensions.md). Priority is undecided.
+See [`balance-dimensions.md`](balance-dimensions.md). Known dimensions are listed there. Which dimensions matter, and their priority, are not finalized.
 
-- Answer:
+- Answer: Magnus Vortex, 2026-12-24. It is too soon to finalize which balance dimensions matter, or their priority. Known dimensions to consider: damage, area of effect, control, utility, scaling, concentration, spell level, action economy, cast time, components (verbal, somatic, material), consumed components, and risk to party members. Components and consumed components will likely be deprioritized a little, because players can abuse them when a DM ignores components. Spells with no or very few components need careful analysis.
 
 ### What should a user be able to do in the first prototype?
 
