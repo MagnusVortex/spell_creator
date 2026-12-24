@@ -18,7 +18,7 @@ Decision (Magnus Vortex, 2026-12-24):
 
 Until a row is marked excluded, assume spells from in-scope publications are in scope. Custom, homebrew, playtest, and unofficial-preview sources stay out.
 
-A missing row is not a decision to exclude a book. Adventures and other official books whose spell content was not confirmed are listed under Uncertain titles.
+A missing row is not a decision to exclude a book. The five titles that were previously uncertain were resolved on 2026-12-24.
 
 ## Inclusion values
 
@@ -85,6 +85,9 @@ One row per publication. Official titles are used. Year citations are in Year so
 | Ravenloft: The Horrors Within | Wizards of the Coast | 2026 | 5.5e (2024) | uncertain | included | WPN lists subclasses, species, monsters, and domains. Spells are not listed. [WPN](https://wpn.wizards.com/en/products/ravenloft-the-horrors-within) |
 | Arcana Unleashed | Wizards of the Coast | 2026 | 5.5e (2024) | yes | included | WPN lists 33 new and revised spells. [WPN](https://wpn.wizards.com/en/products/arcana-unleashed) |
 | Dungeons & Dragons: World of Warcraft | Wizards of the Coast | 2026 | 5.5e (2024) | yes | included-research | WPN lists 60+ new spells. Blizzard partnership. Re-evaluate during analysis. Deadmines is a dungeon chapter in this book. [WPN](https://wpn.wizards.com/en/products/dnd-world-of-warcraft) |
+| Astarion's Book of Hungers | Wizards of the Coast | 2025 | 5.5e (2024) | yes (creature lists) | included | Official D&D Beyond digital expansion. Contents have no spells chapter. Feats grant existing spells. Creature stat blocks include spell lists. [D&D Beyond](https://www.dndbeyond.com/sources/dnd/aboh); [D&D Beyond article](https://www.dndbeyond.com/posts/2032-everything-you-need-to-know-about-the-new) |
+| Netheril's Fall | Wizards of the Coast | 2025 | 5.5e (2024) | yes (creature lists) | included | Official D&D Beyond digital expansion. Official notes list maps, magic items, and monsters, not new spells. Bestiary stat blocks include spell lists. [D&D Beyond](https://www.dndbeyond.com/sources/dnd/nf); [support thread](https://www.dndbeyond.com/forums/d-d-beyond-general/release-issues-support/232171-netherils-fall-issues-and-support-thread) |
+| Lorwyn: First Light | Wizards of the Coast | 2025 | 5.5e (2024) | yes | included | Official D&D Beyond digital expansion for a Magic: The Gathering setting. No spells chapter. Feats and species grant existing spells. [D&D Beyond](https://www.dndbeyond.com/sources/dnd/lfl); [D&D Beyond article](https://www.dndbeyond.com/posts/2069-add-a-delightful-twist-to-forgotten-realms) |
 
 ### Adventures with confirmed or named spell relevance
 
@@ -96,6 +99,7 @@ One row per publication. Official titles are used. Year citations are in Year so
 | Critical Role: Call of the Netherdeep | Wizards of the Coast | 2022 | 5e (2014) | uncertain | included | Named in scope. WPN lists magic items, creatures, and rival NPCs, not spells. Creature appendix may include spell lists. [WPN](https://wpn.wizards.com/en/products/critical-role-presents-call-of-the-netherdeep-dandd-adventure-book); [D&D Beyond](https://www.dndbeyond.com/sources/dnd/cotn) |
 | Arcana Unleashed: Deadfall | Wizards of the Coast | 2026 | 5.5e (2024) | uncertain | included | Official product copy lists the adventure, gazetteer, creatures, and magic items. Spells are not listed. [D&D Beyond](https://www.dndbeyond.com/posts/2203-everything-you-need-to-know-about-arcana-unleashed) |
 | World of Warcraft: Icecrown Citadel | Wizards of the Coast | 2026 | 5.5e (2024) | uncertain | included-research | Digital adventure with the Icecrown Citadel map pack. Product copy lists magic items, not spells. Re-evaluate with other World of Warcraft sources. [D&D Beyond](https://www.dndbeyond.com/sources/dnd/icc) |
+| D&D Encounters: Deadmines Dungeon | Wizards of the Coast | 2026 | 5.5e (2024) | no | included-research | Separate official organized-play adventure. D&D Beyond also lists it as World of Warcraft: Deadmines Dungeon. Product copy lists sessions and maps, not spells. Re-evaluate with other World of Warcraft sources. [WPN](https://wpn.wizards.com/en/news/dnd-organized-play-season-of-champions); [D&D Beyond marketplace](https://marketplace.dndbeyond.com/BB_Collection_WoW/3T2GOH3) |
 
 ### Critical Role books treated as official for research
 
@@ -117,15 +121,7 @@ These kits include a rules booklet. Spell content follows the Basic Rules or Fre
 
 ## Uncertain titles
 
-These publications are recorded because they may belong in the catalog. They are not treated as confirmed spell sources.
-
-| Title | Publisher | Year | Rules edition | Contains spells | Inclusion | Notes |
-| --- | --- | --- | --- | --- | --- | --- |
-| Astarion's Book of Hungers | Wizards of the Coast | 2025 | 5.5e (2024) | uncertain | uncertain | Digital D&D Beyond supplement. Secondary list does not mention spells. |
-| Netheril's Fall | Wizards of the Coast | 2025 | 5.5e (2024) | uncertain | uncertain | Digital D&D Beyond supplement. Secondary list describes gazetteer, adventures, items, and monsters. |
-| Lorwyn: First Light | Wizards of the Coast | 2025 | 5.5e (2024) | uncertain | uncertain | Digital D&D Beyond supplement for a Magic: The Gathering setting. Spells not confirmed. |
-| World of Warcraft: Deadmines Dungeon | Wizards of the Coast | 2026 | 5.5e (2024) | uncertain | uncertain | D&D Beyond lists this as a source. The core World of Warcraft book also presents Deadmines as a dungeon chapter. Separate publication status is unsettled. |
-| Monstrous Compendium Volume 3: Minecraft Creatures | Wizards of the Coast | uncertain | 5e (2014) | uncertain | uncertain | Partnership status and spell content were not confirmed. |
+No titles remain uncertain.
 
 Other official 5e adventure books exist, including Hoard of the Dragon Queen, The Rise of Tiamat, Out of the Abyss, Curse of Strahd, and later campaigns. They are omitted here unless a contents page or product listing showed spells, or a recorded decision named the book. Omission is not an exclusion.
 
@@ -158,6 +154,7 @@ Record each ruled-out publication here, with the reason and the date of the deci
 | Horde Player's Guide | 2026-12-24 | Older d20 / D&D 3.x Warcraft RPG book. Not Fifth Edition. |
 | World of Warcraft Monster Guide | 2026-12-24 | Older d20 / D&D 3.x Warcraft RPG book. Not Fifth Edition. |
 | World of Warcraft: Dark Factions | 2026-12-24 | Older d20 / D&D 3.x Warcraft RPG book. Not Fifth Edition. |
+| Monstrous Compendium Volume 3: Minecraft Creatures | 2026-12-24 | Partnered licensed product with Minecraft / Microsoft. Official Fifth Edition bestiary, but the in-scope WotC set is non-partnered books, plus the named exceptions. The five stat blocks do not print spell lists. |
 
 ## Year sources
 
@@ -200,7 +197,9 @@ Years below are the publication years used in the tables. A day is given only wh
 - Heroes of Faerûn and Adventures in Faerûn, 11 November 2025: [WPN Heroes of Faerûn](https://wpn.wizards.com/en/products/forgotten-realms-heroes-of-faerun); Wikipedia rulebooks page.
 - Eberron: Forge of the Artificer, 9 December 2025: [WPN](https://wpn.wizards.com/en/products/product-details-or-d-and-d-or-eberron-forge-of-the-artificer).
 - Heroes of the Borderlands, 16 September 2025: Wikipedia rulebooks page.
-- Astarion's Book of Hungers, Netheril's Fall, and Lorwyn: First Light, November 2025: secondary retail list, not an official product page. Years are provisional.
+- Astarion's Book of Hungers and Netheril's Fall, 11 November 2025; Lorwyn: First Light, 18 November 2025: [D&D Beyond Forgotten Realms article](https://www.dndbeyond.com/posts/2032-everything-you-need-to-know-about-the-new); [D&D Beyond Lorwyn article](https://www.dndbeyond.com/posts/2069-add-a-delightful-twist-to-forgotten-realms).
+- D&D Encounters: Deadmines Dungeon, 2026: digital play kit 14 October 2026; early access 3 November 2026. [WPN](https://wpn.wizards.com/en/news/dnd-organized-play-season-of-champions).
+- Monstrous Compendium Volume 3: Minecraft Creatures, 2023: [D&D Beyond, 28 March 2023](https://www.dndbeyond.com/posts/1469-d-d-direct-2023-recap-catch-up-on-the-latest-d-d).
 - Ravenloft: The Horrors Within, 16 June 2026: [WPN](https://wpn.wizards.com/en/products/ravenloft-the-horrors-within).
 - Arcana Unleashed and Deadfall, 15 September 2026: [WPN](https://wpn.wizards.com/en/products/arcana-unleashed); [D&D Beyond](https://www.dndbeyond.com/posts/2203-everything-you-need-to-know-about-arcana-unleashed).
 - Dungeons & Dragons: World of Warcraft, 17 November 2026: [WPN](https://wpn.wizards.com/en/products/dnd-world-of-warcraft). Icecrown Citadel uses the same announced release window; a separate day was not confirmed, so the year is 2026.
@@ -213,6 +212,7 @@ Years below are the publication years used in the tables. A day is given only wh
 - The inclusion rule above records the 2026-12-24 decisions in [`open-questions.md`](open-questions.md). World of Warcraft sources and Acquisitions Incorporated are included in research and re-evaluated during analysis. After the exhaustive spell list exists, sources can be removed during analysis. Playtest and unofficial-preview material are out of scope.
 - Every spell and source in scope must be for D&D Fifth Edition, including 5.5e. The older d20 / D&D 3.x Warcraft RPG books are excluded. The 2026 Wizards of the Coast World of Warcraft books remain in research.
 - Magic: The Gathering settings published by Wizards of the Coast are treated as official WotC books.
+- On 2026-12-24 research resolved the five previously uncertain titles. Astarion's Book of Hungers, Netheril's Fall, and Lorwyn: First Light are included. D&D Encounters: Deadmines Dungeon is included for research with the other World of Warcraft sources. Monstrous Compendium Volume 3: Minecraft Creatures is excluded as a partnered licensed product.
 - Research needs to record whether each spell has been reprinted, because reprints determine legacy versus current.
 - If a spell appears in more than one book, note the printings in [`spell-corpus.md`](spell-corpus.md) rather than duplicating the spell as separate designs unless research shows they differ.
 - Do not copy spell text into this catalog.
