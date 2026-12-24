@@ -67,9 +67,9 @@ Add new questions below as research proceeds.
 
 ### Should D&D Beyond Drops spells stay in the corpus?
 
-Drops are official Wizards of the Coast 5.5e digital releases. The first source-catalog pass did not give them a row. The corpus currently records 15 unique Drops spells as a catalog gap.
+Drops are official Wizards of the Coast 5.5e digital releases. The first source-catalog pass did not give them a row. The corpus recorded 15 unique Drops spells as a catalog gap until this decision.
 
-- Answer:
+- Answer: Magnus Vortex, 2026-12-24. D&D Beyond Drops are in scope. Add them to the source catalog. In the spell corpus, those spells are included.
 
 ### Are Summon Dragon and Summon Draconic Spirit the same spell?
 

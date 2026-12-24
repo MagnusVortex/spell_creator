@@ -16,6 +16,7 @@ Decision (Magnus Vortex, 2026-12-24):
 - Not 5e spell sources: Candela Obscura and Daggerheart.
 - Out of scope: playtest and unofficial-preview material.
 - Monstrous Compendium Volume 3: Minecraft Creatures is out. (Magnus Vortex, 2026-12-24)
+- D&D Beyond Drops are in scope. (Magnus Vortex, 2026-12-24)
 
 Until a row is marked excluded, assume spells from in-scope publications are in scope. Custom, homebrew, playtest, and unofficial-preview sources stay out.
 
@@ -89,6 +90,7 @@ One row per publication. Official titles are used. Year citations are in Year so
 | Astarion's Book of Hungers | Wizards of the Coast | 2025 | 5.5e (2024) | yes (creature lists) | included | Official D&D Beyond digital expansion. Contents have no spells chapter. Feats grant existing spells. Creature stat blocks include spell lists. [D&D Beyond](https://www.dndbeyond.com/sources/dnd/aboh); [D&D Beyond article](https://www.dndbeyond.com/posts/2032-everything-you-need-to-know-about-the-new) |
 | Netheril's Fall | Wizards of the Coast | 2025 | 5.5e (2024) | yes (creature lists) | included | Official D&D Beyond digital expansion. Official notes list maps, magic items, and monsters, not new spells. Bestiary stat blocks include spell lists. [D&D Beyond](https://www.dndbeyond.com/sources/dnd/nf); [support thread](https://www.dndbeyond.com/forums/d-d-beyond-general/release-issues-support/232171-netherils-fall-issues-and-support-thread) |
 | Lorwyn: First Light | Wizards of the Coast | 2025 | 5.5e (2024) | yes | included | Official D&D Beyond digital expansion for a Magic: The Gathering setting. No spells chapter. Feats and species grant existing spells. [D&D Beyond](https://www.dndbeyond.com/sources/dnd/lfl); [D&D Beyond article](https://www.dndbeyond.com/posts/2069-add-a-delightful-twist-to-forgotten-realms) |
+| D&D Beyond Drops | Wizards of the Coast | 2026 | 5.5e (2024) | yes | included | Official D&D Beyond subscription library. Launch 7 May 2026 included five spells; later monthly drops added more. The corpus records 15 unique Drops spells, plus a tag for Armor of Agathys. In scope. Decision: Magnus Vortex, 2026-12-24. [D&D Beyond](https://www.dndbeyond.com/posts/2156-introducing-d-d-beyond-drops-a-growing-content); [Drops errata](https://www.dndbeyond.com/sources/dnd/sae/ddb-drops) |
 
 ### Adventures with confirmed or named spell relevance
 
@@ -207,6 +209,7 @@ Years below are the publication years used in the tables. A day is given only wh
 - Older Warcraft and World of Warcraft RPG years: [Warcraft Wiki](https://warcraft.wiki.gg/wiki/Sword_%26_Sorcery_Studios) and [Wikipedia, Warcraft: The Roleplaying Game](https://en.wikipedia.org/wiki/Warcraft:_The_Roleplaying_Game).
 - Princes of the Apocalypse, 7 April 2015: Arcane Eye. The year is 2015.
 - Starter Set, 15 July 2014: Wikipedia rulebooks page and Arcane Eye.
+- D&D Beyond Drops, 7 May 2026 launch: [D&D Beyond](https://www.dndbeyond.com/posts/2156-introducing-d-d-beyond-drops-a-growing-content). Later monthly drops continued through 2026.
 
 ## Catalog notes
 
@@ -217,5 +220,5 @@ Years below are the publication years used in the tables. A day is given only wh
 - Monstrous Compendium Volume 3: Minecraft Creatures is out. Decision: Magnus Vortex, 2026-12-24.
 - Research needs to record whether each spell has been reprinted, because reprints determine legacy versus current.
 - If a spell appears in more than one book, note the printings in [`spell-printings.md`](spell-printings.md) rather than duplicating the spell as separate designs unless research shows they differ.
-- D&D Beyond Drops are official 5.5e digital releases with unique spells. They were not given a catalog row in the first catalog pass. The corpus records them as a catalog gap.
+- D&D Beyond Drops are in scope. Decision: Magnus Vortex, 2026-12-24. The corpus tags those spells `included`.
 - Do not copy spell text into this catalog.

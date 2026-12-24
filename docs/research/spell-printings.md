@@ -111,12 +111,12 @@ Do not treat this table as copied rules text. Level and school are bibliographic
 | Arcane Vigor | Arcane Vigor |  | 2 | Abjuration | Dungeons & Dragons: World of Warcraft | 5.5e (2024) | no | no | yes | included-research | appearance; appearance of an existing spell; D&D Beyond listing |
 | Armor of Agathys | Armor of Agathys |  | 1 | Abjuration | Player's Handbook (2014) | 5e (2014) | yes | no | yes | included | D&D Beyond listing |
 | Armor of Agathys | Armor of Agathys |  | 1 | Abjuration | Player's Handbook (2024) | 5.5e (2024) | no | yes | yes | included | D&D Beyond listing |
-| Armor of Agathys | Armor of Agathys |  | 1 | Abjuration | D&D Beyond Drops | 5.5e (2024) | no | no | yes | catalog-gap | appearance; appearance of an existing spell; D&D Beyond listing |
+| Armor of Agathys | Armor of Agathys |  | 1 | Abjuration | D&D Beyond Drops | 5.5e (2024) | no | no | yes | included | appearance; appearance of an existing spell; D&D Beyond listing |
 | Armor of Agathys | Armor of Agathys |  | 1 | Abjuration | Dungeons & Dragons: World of Warcraft | 5.5e (2024) | no | no | yes | included-research | appearance; appearance of an existing spell; D&D Beyond listing |
 | Arms of Hadar | Arms of Hadar |  | 1 | Conjuration | Player's Handbook (2014) | 5e (2014) | yes | no | yes | included | D&D Beyond listing |
 | Arms of Hadar | Arms of Hadar |  | 1 | Conjuration | Player's Handbook (2024) | 5.5e (2024) | no | yes | yes | included | D&D Beyond listing |
 | Ashardalon’s Stride | Ashardalon's Stride |  | 3 | Transmutation | Fizban's Treasury of Dragons | 5e (2014) | no | yes | no | included | D&D Beyond listing |
-| Astral Flood | Astral Flood |  | 3 | Evocation | D&D Beyond Drops | 5.5e (2024) | no | yes | no | catalog-gap | D&D Beyond listing |
+| Astral Flood | Astral Flood |  | 3 | Evocation | D&D Beyond Drops | 5.5e (2024) | no | yes | no | included | D&D Beyond listing |
 | Astral Projection | Astral Projection |  | 9 | Necromancy | Basic Rules (2014) | 5e (2014) | yes | no | yes | included | D&D Beyond listing |
 | Astral Projection | Astral Projection |  | 9 | Necromancy | Player's Handbook (2014) | 5e (2014) | yes | no | yes | included | D&D Beyond listing |
 | Astral Projection | Astral Projection |  | 9 | Necromancy | System Reference Document 5.1 | 5e (2014) | yes | no | yes | included | SRD 5.1 header |
@@ -242,7 +242,7 @@ Do not treat this table as copied rules text. Level and school are bibliographic
 | Blur | Blur |  | 2 | Illusion | 2024 D&D Free Rules | 5.5e (2024) | no | no | yes | included | D&D Beyond listing |
 | Blur | Blur |  | 2 | Illusion | Player's Handbook (2024) | 5.5e (2024) | no | yes | yes | included | D&D Beyond listing |
 | Blur | Blur |  | 2 | Illusion | System Reference Document 5.2 | 5.5e (2024) | no | no | yes | included | SRD 5.2 header |
-| Bolster from Death | Bolster from Death |  | 3 | Necromancy | D&D Beyond Drops | 5.5e (2024) | no | yes | no | catalog-gap | D&D Beyond listing |
+| Bolster from Death | Bolster from Death |  | 3 | Necromancy | D&D Beyond Drops | 5.5e (2024) | no | yes | no | included | D&D Beyond listing |
 | Bones of the Earth | Bones of the Earth |  | 6 | Transmutation | Elemental Evil Player's Companion | 5e (2014) | yes | no | yes | included | D&D Beyond listing |
 | Bones of the Earth | Bones of the Earth |  | 6 | Transmutation | Princes of the Apocalypse | 5e (2014) | yes | no | yes | included | PotA Appendix B; D&D Beyond source filter returned no PotA spells |
 | Bones of the Earth | Bones of the Earth |  | 6 | Transmutation | Xanathar's Guide to Everything | 5e (2014) | no | yes | yes | included | D&D Beyond listing |
@@ -257,7 +257,7 @@ Do not treat this table as copied rules text. Level and school are bibliographic
 | Burning Hands | Burning Hands |  | 1 | Evocation | 2024 D&D Free Rules | 5.5e (2024) | no | no | yes | included | D&D Beyond listing |
 | Burning Hands | Burning Hands |  | 1 | Evocation | Player's Handbook (2024) | 5.5e (2024) | no | yes | yes | included | D&D Beyond listing |
 | Burning Hands | Burning Hands |  | 1 | Evocation | System Reference Document 5.2 | 5.5e (2024) | no | no | yes | included | SRD 5.2 header |
-| Buzzing Bee | Buzzing Bee |  | 1 | Conjuration | D&D Beyond Drops | 5.5e (2024) | no | yes | no | catalog-gap | D&D Beyond listing |
+| Buzzing Bee | Buzzing Bee |  | 1 | Conjuration | D&D Beyond Drops | 5.5e (2024) | no | yes | no | included | D&D Beyond listing |
 | Cacophonic Shield | Cacophonic Shield |  | 3 | Evocation | Forgotten Realms: Heroes of Faerûn | 5.5e (2024) | no | yes | no | included | D&D Beyond listing |
 | Call Lightning | Call Lightning |  | 3 | Conjuration | Basic Rules (2014) | 5e (2014) | yes | no | yes | included | D&D Beyond listing |
 | Call Lightning | Call Lightning |  | 3 | Conjuration | Player's Handbook (2014) | 5e (2014) | yes | no | yes | included | D&D Beyond listing |
@@ -304,7 +304,7 @@ Do not treat this table as copied rules text. Level and school are bibliographic
 | Chill Touch | Chill Touch |  | Cantrip | Necromancy | 2024 D&D Free Rules | 5.5e (2024) | no | no | yes | included | D&D Beyond listing |
 | Chill Touch | Chill Touch |  | Cantrip | Necromancy | Player's Handbook (2024) | 5.5e (2024) | no | yes | yes | included | D&D Beyond listing |
 | Chill Touch | Chill Touch |  | Cantrip | Necromancy | System Reference Document 5.2 | 5.5e (2024) | no | no | yes | included | SRD 5.2 header |
-| Chilling Fog | Chilling Fog |  | 3 | Conjuration | D&D Beyond Drops | 5.5e (2024) | no | yes | no | catalog-gap | D&D Beyond listing |
+| Chilling Fog | Chilling Fog |  | 3 | Conjuration | D&D Beyond Drops | 5.5e (2024) | no | yes | no | included | D&D Beyond listing |
 | Chromatic Orb | Chromatic Orb |  | 1 | Evocation | Player's Handbook (2014) | 5e (2014) | yes | no | yes | included | D&D Beyond listing |
 | Chromatic Orb | Chromatic Orb |  | 1 | Evocation | 2024 D&D Free Rules | 5.5e (2024) | no | no | yes | included | D&D Beyond listing |
 | Chromatic Orb | Chromatic Orb |  | 1 | Evocation | Player's Handbook (2024) | 5.5e (2024) | no | yes | yes | included | D&D Beyond listing |
@@ -423,8 +423,8 @@ Do not treat this table as copied rules text. Level and school are bibliographic
 | Conjure Minor Elementals | Conjure Minor Elementals |  | 4 | Conjuration | 2024 D&D Free Rules | 5.5e (2024) | no | no | yes | included | D&D Beyond listing |
 | Conjure Minor Elementals | Conjure Minor Elementals |  | 4 | Conjuration | Player's Handbook (2024) | 5.5e (2024) | no | yes | yes | included | D&D Beyond listing |
 | Conjure Minor Elementals | Conjure Minor Elementals |  | 4 | Conjuration | System Reference Document 5.2 | 5.5e (2024) | no | no | yes | included | SRD 5.2 header |
-| Conjure Tools | Conjure Tools |  | 2 | Conjuration | D&D Beyond Drops | 5.5e (2024) | no | yes | no | catalog-gap | D&D Beyond listing |
-| Conjure Vermin | Conjure Vermin |  | 4 | Conjuration | D&D Beyond Drops | 5.5e (2024) | no | yes | no | catalog-gap | D&D Beyond listing |
+| Conjure Tools | Conjure Tools |  | 2 | Conjuration | D&D Beyond Drops | 5.5e (2024) | no | yes | no | included | D&D Beyond listing |
+| Conjure Vermin | Conjure Vermin |  | 4 | Conjuration | D&D Beyond Drops | 5.5e (2024) | no | yes | no | included | D&D Beyond listing |
 | Conjure Volley | Conjure Volley |  | 5 | Conjuration | Player's Handbook (2014) | 5e (2014) | yes | no | yes | included | D&D Beyond listing |
 | Conjure Volley | Conjure Volley |  | 5 | Conjuration | Player's Handbook (2024) | 5.5e (2024) | no | yes | yes | included | D&D Beyond listing |
 | Conjure Woodland Beings | Conjure Woodland Beings |  | 4 | Conjuration | Basic Rules (2014) | 5e (2014) | yes | no | yes | included | D&D Beyond listing |
@@ -844,7 +844,7 @@ Do not treat this table as copied rules text. Level and school are bibliographic
 | Feather Fall | Feather Fall |  | 1 | Transmutation | System Reference Document 5.2 | 5.5e (2024) | no | no | yes | included | SRD 5.2 header |
 | Feign Death | Feign Death |  | 3 | Necromancy | Player's Handbook (2014) | 5e (2014) | yes | no | yes | included | D&D Beyond listing |
 | Feign Death | Feign Death |  | 3 | Necromancy | Player's Handbook (2024) | 5.5e (2024) | no | yes | yes | included | D&D Beyond listing |
-| Feign Interest | Feign Interest |  | 1 | Illusion | D&D Beyond Drops | 5.5e (2024) | no | yes | no | catalog-gap | D&D Beyond listing |
+| Feign Interest | Feign Interest |  | 1 | Illusion | D&D Beyond Drops | 5.5e (2024) | no | yes | no | included | D&D Beyond listing |
 | Fel Rush | Fel Rush |  | 1 | Transmutation | Dungeons & Dragons: World of Warcraft | 5.5e (2024) | no | yes | no | included-research | D&D Beyond listing |
 | Feral Prowl | Feral Prowl |  | 2 | Transmutation | Dungeons & Dragons: World of Warcraft | 5.5e (2024) | no | yes | no | included-research | D&D Beyond listing |
 | Festering Blast | Festering Blast |  | 4 | Necromancy | Arcana Unleashed | 5.5e (2024) | no | yes | no | included | D&D Beyond listing |
@@ -1268,7 +1268,7 @@ Do not treat this table as copied rules text. Level and school are bibliographic
 | Insect Plague | Insect Plague |  | 5 | Conjuration | 2024 D&D Free Rules | 5.5e (2024) | no | no | yes | included | D&D Beyond listing |
 | Insect Plague | Insect Plague |  | 5 | Conjuration | Player's Handbook (2024) | 5.5e (2024) | no | yes | yes | included | D&D Beyond listing |
 | Insect Plague | Insect Plague |  | 5 | Conjuration | System Reference Document 5.2 | 5.5e (2024) | no | no | yes | included | SRD 5.2 header |
-| Insidious Rhythm | Insidious Rhythm |  | 1 | Enchantment | D&D Beyond Drops | 5.5e (2024) | no | yes | no | catalog-gap | D&D Beyond listing |
+| Insidious Rhythm | Insidious Rhythm |  | 1 | Enchantment | D&D Beyond Drops | 5.5e (2024) | no | yes | no | included | D&D Beyond listing |
 | Intellect Fortress | Intellect Fortress |  | 3 | Abjuration | Tasha's Cauldron of Everything | 5e (2014) | no | yes | no | included | D&D Beyond listing |
 | Investiture of Flame | Investiture of Flame |  | 6 | Transmutation | Elemental Evil Player's Companion | 5e (2014) | yes | no | yes | included | D&D Beyond listing |
 | Investiture of Flame | Investiture of Flame |  | 6 | Transmutation | Princes of the Apocalypse | 5e (2014) | yes | no | yes | included | PotA Appendix B; D&D Beyond source filter returned no PotA spells |
@@ -1316,7 +1316,7 @@ Do not treat this table as copied rules text. Level and school are bibliographic
 | Legend Lore | Legend Lore |  | 5 | Divination | 2024 D&D Free Rules | 5.5e (2024) | no | no | yes | included | D&D Beyond listing |
 | Legend Lore | Legend Lore |  | 5 | Divination | Player's Handbook (2024) | 5.5e (2024) | no | yes | yes | included | D&D Beyond listing |
 | Legend Lore | Legend Lore |  | 5 | Divination | System Reference Document 5.2 | 5.5e (2024) | no | no | yes | included | SRD 5.2 header |
-| Leomund’s Lamentable Belaborment | Leomund’s Lamentable Belaborment |  | 6 | Enchantment | D&D Beyond Drops | 5.5e (2024) | no | yes | no | catalog-gap | D&D Beyond listing |
+| Leomund’s Lamentable Belaborment | Leomund’s Lamentable Belaborment |  | 6 | Enchantment | D&D Beyond Drops | 5.5e (2024) | no | yes | no | included | D&D Beyond listing |
 | Leomund’s Secret Chest | Secret Chest | Secret Chest | 4 | Conjuration | Basic Rules (2014) | 5e (2014) | yes | no | yes | included | D&D Beyond listing |
 | Leomund’s Secret Chest | Leomund's Secret Chest | Secret Chest | 4 | Conjuration | Player's Handbook (2014) | 5e (2014) | yes | no | yes | included | D&D Beyond listing |
 | Leomund’s Secret Chest | Secret Chest | Secret Chest | 4 | Conjuration | System Reference Document 5.1 | 5e (2014) | yes | no | yes | included | SRD 5.1 header; license name |
@@ -1667,7 +1667,7 @@ Do not treat this table as copied rules text. Level and school are bibliographic
 | Phantom Steed | Phantom Steed |  | 3 | Illusion | 2024 D&D Free Rules | 5.5e (2024) | no | no | yes | included | D&D Beyond listing |
 | Phantom Steed | Phantom Steed |  | 3 | Illusion | Player's Handbook (2024) | 5.5e (2024) | no | yes | yes | included | D&D Beyond listing |
 | Phantom Steed | Phantom Steed |  | 3 | Illusion | System Reference Document 5.2 | 5.5e (2024) | no | no | yes | included | SRD 5.2 header |
-| Pinky Swear | Pinky Swear |  | 2 | Abjuration | D&D Beyond Drops | 5.5e (2024) | no | yes | no | catalog-gap | D&D Beyond listing |
+| Pinky Swear | Pinky Swear |  | 2 | Abjuration | D&D Beyond Drops | 5.5e (2024) | no | yes | no | included | D&D Beyond listing |
 | Planar Ally | Planar Ally |  | 6 | Conjuration | Basic Rules (2014) | 5e (2014) | yes | no | yes | included | D&D Beyond listing |
 | Planar Ally | Planar Ally |  | 6 | Conjuration | Player's Handbook (2014) | 5e (2014) | yes | no | yes | included | D&D Beyond listing |
 | Planar Ally | Planar Ally |  | 6 | Conjuration | System Reference Document 5.1 | 5e (2014) | yes | no | yes | included | SRD 5.1 header |
@@ -1800,7 +1800,7 @@ Do not treat this table as copied rules text. Level and school are bibliographic
 | Pyrotechnics | Pyrotechnics |  | 2 | Transmutation | Elemental Evil Player's Companion | 5e (2014) | yes | no | yes | included | D&D Beyond listing |
 | Pyrotechnics | Pyrotechnics |  | 2 | Transmutation | Princes of the Apocalypse | 5e (2014) | yes | no | yes | included | PotA Appendix B; D&D Beyond source filter returned no PotA spells |
 | Pyrotechnics | Pyrotechnics |  | 2 | Transmutation | Xanathar's Guide to Everything | 5e (2014) | no | yes | yes | included | D&D Beyond listing |
-| Quick Clothier | Quick Clothier |  | 1 | Transmutation | D&D Beyond Drops | 5.5e (2024) | no | yes | no | catalog-gap | D&D Beyond listing |
+| Quick Clothier | Quick Clothier |  | 1 | Transmutation | D&D Beyond Drops | 5.5e (2024) | no | yes | no | included | D&D Beyond listing |
 | Rain of Fire | Rain of Fire |  | 3 | Evocation | Dungeons & Dragons: World of Warcraft | 5.5e (2024) | no | yes | no | included-research | D&D Beyond listing |
 | Raise Dead | Raise Dead |  | 5 | Necromancy | Basic Rules (2014) | 5e (2014) | yes | no | yes | included | D&D Beyond listing |
 | Raise Dead | Raise Dead |  | 5 | Necromancy | Player's Handbook (2014) | 5e (2014) | yes | no | yes | included | D&D Beyond listing |
@@ -1915,7 +1915,7 @@ Do not treat this table as copied rules text. Level and school are bibliographic
 | Scrying | Scrying |  | 5 | Divination | 2024 D&D Free Rules | 5.5e (2024) | no | no | yes | included | D&D Beyond listing |
 | Scrying | Scrying |  | 5 | Divination | Player's Handbook (2024) | 5.5e (2024) | no | yes | yes | included | D&D Beyond listing |
 | Scrying | Scrying |  | 5 | Divination | System Reference Document 5.2 | 5.5e (2024) | no | no | yes | included | SRD 5.2 header |
-| Searing Orb | Searing Orb |  | 2 | Evocation | D&D Beyond Drops | 5.5e (2024) | no | yes | no | catalog-gap | D&D Beyond listing |
+| Searing Orb | Searing Orb |  | 2 | Evocation | D&D Beyond Drops | 5.5e (2024) | no | yes | no | included | D&D Beyond listing |
 | Searing Smite | Searing Smite |  | 1 | Evocation | Player's Handbook (2014) | 5e (2014) | yes | no | yes | included | D&D Beyond listing |
 | Searing Smite | Searing Smite |  | 1 | Evocation | 2024 D&D Free Rules | 5.5e (2024) | no | no | yes | included | D&D Beyond listing |
 | Searing Smite | Searing Smite |  | 1 | Evocation | Player's Handbook (2024) | 5.5e (2024) | no | yes | yes | included | D&D Beyond listing |
@@ -2113,7 +2113,7 @@ Do not treat this table as copied rules text. Level and school are bibliographic
 | Steel Wind Strike | Steel Wind Strike |  | 5 | Conjuration | Xanathar's Guide to Everything | 5e (2014) | yes | no | yes | included | D&D Beyond listing |
 | Steel Wind Strike | Steel Wind Strike |  | 5 | Conjuration | Player's Handbook (2024) | 5.5e (2024) | no | yes | yes | included | D&D Beyond listing |
 | Steel Wind Strike | Steel Wind Strike |  | 5 | Conjuration | Ravenloft: The Horrors Within | 5.5e (2024) | no | no | yes | included | appearance; D&D Beyond listing |
-| Sticks to Snakes | Sticks to Snakes |  | 4 | Transmutation | D&D Beyond Drops | 5.5e (2024) | no | yes | no | catalog-gap | D&D Beyond listing |
+| Sticks to Snakes | Sticks to Snakes |  | 4 | Transmutation | D&D Beyond Drops | 5.5e (2024) | no | yes | no | included | D&D Beyond listing |
 | Stinking Cloud | Stinking Cloud |  | 3 | Conjuration | Basic Rules (2014) | 5e (2014) | yes | no | yes | included | D&D Beyond listing |
 | Stinking Cloud | Stinking Cloud |  | 3 | Conjuration | Player's Handbook (2014) | 5e (2014) | yes | no | yes | included | D&D Beyond listing |
 | Stinking Cloud | Stinking Cloud |  | 3 | Conjuration | System Reference Document 5.1 | 5e (2014) | yes | no | yes | included | SRD 5.1 header |
@@ -2291,7 +2291,7 @@ Do not treat this table as copied rules text. Level and school are bibliographic
 | Tongues | Tongues |  | 3 | Divination | 2024 D&D Free Rules | 5.5e (2024) | no | no | yes | included | D&D Beyond listing |
 | Tongues | Tongues |  | 3 | Divination | Player's Handbook (2024) | 5.5e (2024) | no | yes | yes | included | D&D Beyond listing |
 | Tongues | Tongues |  | 3 | Divination | System Reference Document 5.2 | 5.5e (2024) | no | no | yes | included | SRD 5.2 header |
-| Tortoise Shell | Tortoise Shell |  | 2 | Abjuration | D&D Beyond Drops | 5.5e (2024) | no | yes | no | catalog-gap | D&D Beyond listing |
+| Tortoise Shell | Tortoise Shell |  | 2 | Abjuration | D&D Beyond Drops | 5.5e (2024) | no | yes | no | included | D&D Beyond listing |
 | Tranquility | Tranquility |  | 6 | Abjuration | Dungeons & Dragons: World of Warcraft | 5.5e (2024) | no | yes | no | included-research | D&D Beyond listing |
 | Transfix | Transfix |  | 7 | Enchantment | Arcana Unleashed | 5.5e (2024) | no | yes | no | included | D&D Beyond listing |
 | Transmute Rock | Transmute Rock |  | 5 | Transmutation | Elemental Evil Player's Companion | 5e (2014) | yes | no | yes | included | D&D Beyond listing |
@@ -2368,7 +2368,7 @@ Do not treat this table as copied rules text. Level and school are bibliographic
 | Vitriolic Sphere | Vitriolic Sphere |  | 4 | Evocation | Player's Handbook (2024) | 5.5e (2024) | no | yes | yes | included | D&D Beyond listing |
 | Vitriolic Sphere | Vitriolic Sphere |  | 4 | Evocation | System Reference Document 5.2 | 5.5e (2024) | no | no | yes | included | SRD 5.2 header |
 | Void Eruption | Void Eruption |  | 5 | Necromancy | Dungeons & Dragons: World of Warcraft | 5.5e (2024) | no | yes | no | included-research | D&D Beyond listing |
-| Void Star | Void Star |  | 7 | Necromancy | D&D Beyond Drops | 5.5e (2024) | no | yes | no | catalog-gap | D&D Beyond listing |
+| Void Star | Void Star |  | 7 | Necromancy | D&D Beyond Drops | 5.5e (2024) | no | yes | no | included | D&D Beyond listing |
 | Vortex Warp | Vortex Warp |  | 2 | Conjuration | Strixhaven: A Curriculum of Chaos | 5e (2014) | no | yes | no | included | D&D Beyond listing |
 | Wail of the Banshee | Wail of the Banshee |  | 9 | Necromancy | Arcana Unleashed | 5.5e (2024) | no | yes | no | included | D&D Beyond listing |
 | Wall of Fire | Wall of Fire |  | 4 | Evocation | Basic Rules (2014) | 5e (2014) | yes | no | yes | included | D&D Beyond listing |

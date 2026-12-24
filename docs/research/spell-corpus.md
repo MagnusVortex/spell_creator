@@ -75,9 +75,11 @@ Spells from these sources are tagged `included-research` in the printings table:
 
 Tal'Dorei Campaign Setting (2017) is in research. No unique new spell names were confirmed; the Blood Domain list uses existing spells.
 
-## Catalog gaps recorded in the corpus
+## Included digital sources
 
-D&D Beyond Drops are official Wizards of the Coast 5.5e digital releases with 15 unique spells, plus a tag for Armor of Agathys. They were not in the source catalog. They are included here as a catalog gap, not as a settled inclusion decision.
+D&D Beyond Drops are in scope. Decision: Magnus Vortex, 2026-12-24. The corpus records 15 unique Drops spells, plus a tag for Armor of Agathys. Those printings are tagged `included`.
+
+## Catalog gaps recorded in the corpus
 
 Dungeon Masters: Living Spells Play-Along Pack tagged Friends. That pack was not in the source catalog.
 

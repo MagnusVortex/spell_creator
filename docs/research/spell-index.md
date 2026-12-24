@@ -38,10 +38,10 @@ Printing details are in [`spell-printings.md`](spell-printings.md).
 | Arcane Lock |  | 2 | Abjuration | Player's Handbook (2024) | 5.5e (2024) | yes | Basic Rules (2014); Player's Handbook (2014); System Reference Document 5.1; 2024 D&D Free Rules; Player's Handbook (2024); System Reference Document 5.2 |  |
 | Arcane Pulse |  | Cantrip | Evocation | Dungeons & Dragons: World of Warcraft | 5.5e (2024) | no | Dungeons & Dragons: World of Warcraft | includes research source |
 | Arcane Vigor |  | 2 | Abjuration | Player's Handbook (2024) | 5.5e (2024) | yes | Player's Handbook (2024); Dungeons & Dragons: World of Warcraft | includes research source |
-| Armor of Agathys |  | 1 | Abjuration | Player's Handbook (2024) | 5.5e (2024) | yes | Player's Handbook (2014); Player's Handbook (2024); D&D Beyond Drops; Dungeons & Dragons: World of Warcraft | includes research source; includes catalog-gap source |
+| Armor of Agathys |  | 1 | Abjuration | Player's Handbook (2024) | 5.5e (2024) | yes | Player's Handbook (2014); Player's Handbook (2024); D&D Beyond Drops; Dungeons & Dragons: World of Warcraft | includes research source |
 | Arms of Hadar |  | 1 | Conjuration | Player's Handbook (2024) | 5.5e (2024) | yes | Player's Handbook (2014); Player's Handbook (2024) |  |
 | Ashardalon’s Stride |  | 3 | Transmutation | Fizban's Treasury of Dragons | 5e (2014) | no | Fizban's Treasury of Dragons |  |
-| Astral Flood |  | 3 | Evocation | D&D Beyond Drops | 5.5e (2024) | no | D&D Beyond Drops | includes catalog-gap source |
+| Astral Flood |  | 3 | Evocation | D&D Beyond Drops | 5.5e (2024) | no | D&D Beyond Drops |  |
 | Astral Projection |  | 9 | Necromancy | Player's Handbook (2024) | 5.5e (2024) | yes | Basic Rules (2014); Player's Handbook (2014); System Reference Document 5.1; 2024 D&D Free Rules; Player's Handbook (2024); System Reference Document 5.2 |  |
 | Augury |  | 2 | Divination | Player's Handbook (2024) | 5.5e (2024) | yes | Basic Rules (2014); Player's Handbook (2014); System Reference Document 5.1; 2024 D&D Free Rules; Player's Handbook (2024); System Reference Document 5.2 |  |
 | Aura of Evasion |  | 7 | Abjuration | Arcana Unleashed | 5.5e (2024) | no | Arcana Unleashed |  |
@@ -73,14 +73,14 @@ Printing details are in [`spell-printings.md`](spell-printings.md).
 | Blink |  | 3 | Transmutation | Player's Handbook (2024) | 5.5e (2024) | yes | Basic Rules (2014); Player's Handbook (2014); System Reference Document 5.1; 2024 D&D Free Rules; Player's Handbook (2024); System Reference Document 5.2 |  |
 | Blistering Scales |  | 3 | Transmutation | Dungeons & Dragons: World of Warcraft | 5.5e (2024) | no | Dungeons & Dragons: World of Warcraft | includes research source |
 | Blur |  | 2 | Illusion | Player's Handbook (2024) | 5.5e (2024) | yes | Basic Rules (2014); Player's Handbook (2014); System Reference Document 5.1; 2024 D&D Free Rules; Player's Handbook (2024); System Reference Document 5.2 |  |
-| Bolster from Death |  | 3 | Necromancy | D&D Beyond Drops | 5.5e (2024) | no | D&D Beyond Drops | includes catalog-gap source |
+| Bolster from Death |  | 3 | Necromancy | D&D Beyond Drops | 5.5e (2024) | no | D&D Beyond Drops |  |
 | Bones of the Earth |  | 6 | Transmutation | Xanathar's Guide to Everything | 5e (2014) | yes | Elemental Evil Player's Companion; Princes of the Apocalypse; Xanathar's Guide to Everything |  |
 | Bonestorm |  | 5 | Abjuration | Dungeons & Dragons: World of Warcraft | 5.5e (2024) | no | Dungeons & Dragons: World of Warcraft | includes research source |
 | Booming Blade |  | Cantrip | Evocation | Tasha's Cauldron of Everything | 5e (2014) | yes | Sword Coast Adventurer's Guide; Tasha's Cauldron of Everything |  |
 | Borrowed Knowledge |  | 2 | Divination | Strixhaven: A Curriculum of Chaos | 5e (2014) | no | Strixhaven: A Curriculum of Chaos |  |
 | Breath of Eons |  | 4 | Abjuration | Dungeons & Dragons: World of Warcraft | 5.5e (2024) | no | Dungeons & Dragons: World of Warcraft | includes research source |
 | Burning Hands |  | 1 | Evocation | Player's Handbook (2024) | 5.5e (2024) | yes | Basic Rules (2014); Player's Handbook (2014); System Reference Document 5.1; 2024 D&D Free Rules; Player's Handbook (2024); System Reference Document 5.2 |  |
-| Buzzing Bee |  | 1 | Conjuration | D&D Beyond Drops | 5.5e (2024) | no | D&D Beyond Drops | includes catalog-gap source |
+| Buzzing Bee |  | 1 | Conjuration | D&D Beyond Drops | 5.5e (2024) | no | D&D Beyond Drops |  |
 | Cacophonic Shield |  | 3 | Evocation | Forgotten Realms: Heroes of Faerûn | 5.5e (2024) | no | Forgotten Realms: Heroes of Faerûn |  |
 | Call Lightning |  | 3 | Conjuration | Player's Handbook (2024) | 5.5e (2024) | yes | Basic Rules (2014); Player's Handbook (2014); System Reference Document 5.1; 2024 D&D Free Rules; Player's Handbook (2024); System Reference Document 5.2 |  |
 | Calm Emotions |  | 2 | Enchantment | Player's Handbook (2024) | 5.5e (2024) | yes | Basic Rules (2014); Player's Handbook (2014); System Reference Document 5.1; 2024 D&D Free Rules; Player's Handbook (2024); System Reference Document 5.2 |  |
@@ -95,7 +95,7 @@ Printing details are in [`spell-printings.md`](spell-printings.md).
 | Charm Monster |  | 4 | Enchantment | Player's Handbook (2024) | 5.5e (2024) | yes | Xanathar's Guide to Everything; 2024 D&D Free Rules; Player's Handbook (2024); System Reference Document 5.2 |  |
 | Charm Person |  | 1 | Enchantment | Player's Handbook (2024) | 5.5e (2024) | yes | Basic Rules (2014); Player's Handbook (2014); System Reference Document 5.1; 2024 D&D Free Rules; Player's Handbook (2024); System Reference Document 5.2 |  |
 | Chill Touch |  | Cantrip | Necromancy | Player's Handbook (2024) | 5.5e (2024) | yes | Basic Rules (2014); Player's Handbook (2014); System Reference Document 5.1; 2024 D&D Free Rules; Player's Handbook (2024); System Reference Document 5.2 |  |
-| Chilling Fog |  | 3 | Conjuration | D&D Beyond Drops | 5.5e (2024) | no | D&D Beyond Drops | includes catalog-gap source |
+| Chilling Fog |  | 3 | Conjuration | D&D Beyond Drops | 5.5e (2024) | no | D&D Beyond Drops |  |
 | Chromatic Orb |  | 1 | Evocation | Player's Handbook (2024) | 5.5e (2024) | yes | Player's Handbook (2014); 2024 D&D Free Rules; Player's Handbook (2024); System Reference Document 5.2 |  |
 | Circle of Death |  | 6 | Necromancy | Player's Handbook (2024) | 5.5e (2024) | yes | Basic Rules (2014); Player's Handbook (2014); System Reference Document 5.1; 2024 D&D Free Rules; Player's Handbook (2024); System Reference Document 5.2 |  |
 | Circle of Power |  | 5 | Abjuration | Player's Handbook (2024) | 5.5e (2024) | yes | Player's Handbook (2014); Player's Handbook (2024) |  |
@@ -121,8 +121,8 @@ Printing details are in [`spell-printings.md`](spell-printings.md).
 | Conjure Elemental |  | 5 | Conjuration | Player's Handbook (2024) | 5.5e (2024) | yes | Basic Rules (2014); Player's Handbook (2014); System Reference Document 5.1; 2024 D&D Free Rules; Player's Handbook (2024); System Reference Document 5.2 |  |
 | Conjure Fey |  | 6 | Conjuration | Player's Handbook (2024) | 5.5e (2024) | yes | Basic Rules (2014); Player's Handbook (2014); System Reference Document 5.1; 2024 D&D Free Rules; Player's Handbook (2024); System Reference Document 5.2 |  |
 | Conjure Minor Elementals |  | 4 | Conjuration | Player's Handbook (2024) | 5.5e (2024) | yes | Basic Rules (2014); Player's Handbook (2014); System Reference Document 5.1; 2024 D&D Free Rules; Player's Handbook (2024); System Reference Document 5.2 |  |
-| Conjure Tools |  | 2 | Conjuration | D&D Beyond Drops | 5.5e (2024) | no | D&D Beyond Drops | includes catalog-gap source |
-| Conjure Vermin |  | 4 | Conjuration | D&D Beyond Drops | 5.5e (2024) | no | D&D Beyond Drops | includes catalog-gap source |
+| Conjure Tools |  | 2 | Conjuration | D&D Beyond Drops | 5.5e (2024) | no | D&D Beyond Drops |  |
+| Conjure Vermin |  | 4 | Conjuration | D&D Beyond Drops | 5.5e (2024) | no | D&D Beyond Drops |  |
 | Conjure Volley |  | 5 | Conjuration | Player's Handbook (2024) | 5.5e (2024) | yes | Player's Handbook (2014); Player's Handbook (2024) |  |
 | Conjure Woodland Beings |  | 4 | Conjuration | Player's Handbook (2024) | 5.5e (2024) | yes | Basic Rules (2014); Player's Handbook (2014); System Reference Document 5.1; 2024 D&D Free Rules; Player's Handbook (2024); System Reference Document 5.2 |  |
 | Consecration |  | 2 | Evocation | Dungeons & Dragons: World of Warcraft | 5.5e (2024) | no | Dungeons & Dragons: World of Warcraft | includes research source |
@@ -239,7 +239,7 @@ Printing details are in [`spell-printings.md`](spell-printings.md).
 | Fear |  | 3 | Illusion | Player's Handbook (2024) | 5.5e (2024) | yes | Basic Rules (2014); Player's Handbook (2014); System Reference Document 5.1; 2024 D&D Free Rules; Player's Handbook (2024); System Reference Document 5.2 |  |
 | Feather Fall |  | 1 | Transmutation | Player's Handbook (2024) | 5.5e (2024) | yes | Basic Rules (2014); Player's Handbook (2014); System Reference Document 5.1; 2024 D&D Free Rules; Player's Handbook (2024); System Reference Document 5.2 |  |
 | Feign Death |  | 3 | Necromancy | Player's Handbook (2024) | 5.5e (2024) | yes | Player's Handbook (2014); Player's Handbook (2024) |  |
-| Feign Interest |  | 1 | Illusion | D&D Beyond Drops | 5.5e (2024) | no | D&D Beyond Drops | includes catalog-gap source |
+| Feign Interest |  | 1 | Illusion | D&D Beyond Drops | 5.5e (2024) | no | D&D Beyond Drops |  |
 | Fel Rush |  | 1 | Transmutation | Dungeons & Dragons: World of Warcraft | 5.5e (2024) | no | Dungeons & Dragons: World of Warcraft | includes research source |
 | Feral Prowl |  | 2 | Transmutation | Dungeons & Dragons: World of Warcraft | 5.5e (2024) | no | Dungeons & Dragons: World of Warcraft | includes research source |
 | Festering Blast |  | 4 | Necromancy | Arcana Unleashed | 5.5e (2024) | no | Arcana Unleashed |  |
@@ -351,7 +351,7 @@ Printing details are in [`spell-printings.md`](spell-printings.md).
 | Inflict Wounds |  | 1 | Necromancy | Player's Handbook (2024) | 5.5e (2024) | yes | Basic Rules (2014); Player's Handbook (2014); System Reference Document 5.1; 2024 D&D Free Rules; Player's Handbook (2024); System Reference Document 5.2 |  |
 | Innervate |  | 5 | Transmutation | Dungeons & Dragons: World of Warcraft | 5.5e (2024) | no | Dungeons & Dragons: World of Warcraft | includes research source |
 | Insect Plague |  | 5 | Conjuration | Player's Handbook (2024) | 5.5e (2024) | yes | Basic Rules (2014); Player's Handbook (2014); System Reference Document 5.1; 2024 D&D Free Rules; Player's Handbook (2024); System Reference Document 5.2 |  |
-| Insidious Rhythm |  | 1 | Enchantment | D&D Beyond Drops | 5.5e (2024) | no | D&D Beyond Drops | includes catalog-gap source |
+| Insidious Rhythm |  | 1 | Enchantment | D&D Beyond Drops | 5.5e (2024) | no | D&D Beyond Drops |  |
 | Intellect Fortress |  | 3 | Abjuration | Tasha's Cauldron of Everything | 5e (2014) | no | Tasha's Cauldron of Everything |  |
 | Investiture of Flame |  | 6 | Transmutation | Xanathar's Guide to Everything | 5e (2014) | yes | Elemental Evil Player's Companion; Princes of the Apocalypse; Xanathar's Guide to Everything |  |
 | Investiture of Ice |  | 6 | Transmutation | Xanathar's Guide to Everything | 5e (2014) | yes | Elemental Evil Player's Companion; Princes of the Apocalypse; Xanathar's Guide to Everything |  |
@@ -370,7 +370,7 @@ Printing details are in [`spell-printings.md`](spell-printings.md).
 | Lay Waste |  | 7 | Evocation | Dungeons & Dragons: World of Warcraft | 5.5e (2024) | no | Dungeons & Dragons: World of Warcraft | includes research source |
 | Leeching Strike |  | 3 | Necromancy | Dungeons & Dragons: World of Warcraft | 5.5e (2024) | no | Dungeons & Dragons: World of Warcraft | includes research source |
 | Legend Lore |  | 5 | Divination | Player's Handbook (2024) | 5.5e (2024) | yes | Basic Rules (2014); Player's Handbook (2014); System Reference Document 5.1; 2024 D&D Free Rules; Player's Handbook (2024); System Reference Document 5.2 |  |
-| Leomund’s Lamentable Belaborment |  | 6 | Enchantment | D&D Beyond Drops | 5.5e (2024) | no | D&D Beyond Drops | includes catalog-gap source |
+| Leomund’s Lamentable Belaborment |  | 6 | Enchantment | D&D Beyond Drops | 5.5e (2024) | no | D&D Beyond Drops |  |
 | Leomund’s Secret Chest | Secret Chest | 4 | Conjuration | Player's Handbook (2024) | 5.5e (2024) | yes | Basic Rules (2014); Player's Handbook (2014); System Reference Document 5.1; 2024 D&D Free Rules; Player's Handbook (2024); System Reference Document 5.2 |  |
 | Leomund’s Tiny Hut | Tiny Hut | 3 | Evocation | Player's Handbook (2024) | 5.5e (2024) | yes | Basic Rules (2014); Player's Handbook (2014); System Reference Document 5.1; 2024 D&D Free Rules; Player's Handbook (2024); System Reference Document 5.2 |  |
 | Lesser Restoration |  | 2 | Abjuration | Player's Handbook (2024) | 5.5e (2024) | yes | Basic Rules (2014); Player's Handbook (2014); System Reference Document 5.1; 2024 D&D Free Rules; Player's Handbook (2024); System Reference Document 5.2 |  |
@@ -446,7 +446,7 @@ Printing details are in [`spell-printings.md`](spell-printings.md).
 | Phantasmal Force |  | 2 | Illusion | Player's Handbook (2024) | 5.5e (2024) | yes | Player's Handbook (2014); 2024 D&D Free Rules; Player's Handbook (2024); System Reference Document 5.2 |  |
 | Phantasmal Killer |  | 4 | Illusion | Player's Handbook (2024) | 5.5e (2024) | yes | Basic Rules (2014); Player's Handbook (2014); System Reference Document 5.1; 2024 D&D Free Rules; Player's Handbook (2024); System Reference Document 5.2 |  |
 | Phantom Steed |  | 3 | Illusion | Player's Handbook (2024) | 5.5e (2024) | yes | Basic Rules (2014); Player's Handbook (2014); System Reference Document 5.1; 2024 D&D Free Rules; Player's Handbook (2024); System Reference Document 5.2 |  |
-| Pinky Swear |  | 2 | Abjuration | D&D Beyond Drops | 5.5e (2024) | no | D&D Beyond Drops | includes catalog-gap source |
+| Pinky Swear |  | 2 | Abjuration | D&D Beyond Drops | 5.5e (2024) | no | D&D Beyond Drops |  |
 | Planar Ally |  | 6 | Conjuration | Player's Handbook (2024) | 5.5e (2024) | yes | Basic Rules (2014); Player's Handbook (2014); System Reference Document 5.1; 2024 D&D Free Rules; Player's Handbook (2024); System Reference Document 5.2 |  |
 | Planar Binding |  | 5 | Abjuration | Player's Handbook (2024) | 5.5e (2024) | yes | Basic Rules (2014); Player's Handbook (2014); System Reference Document 5.1; 2024 D&D Free Rules; Player's Handbook (2024); System Reference Document 5.2 |  |
 | Plane Shift |  | 7 | Conjuration | Player's Handbook (2024) | 5.5e (2024) | yes | Basic Rules (2014); Player's Handbook (2014); System Reference Document 5.1; 2024 D&D Free Rules; Player's Handbook (2024); System Reference Document 5.2 |  |
@@ -476,7 +476,7 @@ Printing details are in [`spell-printings.md`](spell-printings.md).
 | Pulse Wave |  | 3 | Evocation | Explorer's Guide to Wildemount | 5e (2014) | no | Explorer's Guide to Wildemount |  |
 | Purify Food and Drink |  | 1 | Transmutation | Player's Handbook (2024) | 5.5e (2024) | yes | Basic Rules (2014); Player's Handbook (2014); System Reference Document 5.1; 2024 D&D Free Rules; Player's Handbook (2024); System Reference Document 5.2 |  |
 | Pyrotechnics |  | 2 | Transmutation | Xanathar's Guide to Everything | 5e (2014) | yes | Elemental Evil Player's Companion; Princes of the Apocalypse; Xanathar's Guide to Everything |  |
-| Quick Clothier |  | 1 | Transmutation | D&D Beyond Drops | 5.5e (2024) | no | D&D Beyond Drops | includes catalog-gap source |
+| Quick Clothier |  | 1 | Transmutation | D&D Beyond Drops | 5.5e (2024) | no | D&D Beyond Drops |  |
 | Rain of Fire |  | 3 | Evocation | Dungeons & Dragons: World of Warcraft | 5.5e (2024) | no | Dungeons & Dragons: World of Warcraft | includes research source |
 | Raise Dead |  | 5 | Necromancy | Player's Handbook (2024) | 5.5e (2024) | yes | Basic Rules (2014); Player's Handbook (2014); System Reference Document 5.1; 2024 D&D Free Rules; Player's Handbook (2024); System Reference Document 5.2 |  |
 | Rary’s Telepathic Bond | Telepathic Bond | 5 | Divination | Player's Handbook (2024) | 5.5e (2024) | yes | Basic Rules (2014); Player's Handbook (2014); System Reference Document 5.1; 2024 D&D Free Rules; Player's Handbook (2024) |  |
@@ -508,7 +508,7 @@ Printing details are in [`spell-printings.md`](spell-printings.md).
 | Scorching Ray |  | 2 | Evocation | Player's Handbook (2024) | 5.5e (2024) | yes | Basic Rules (2014); Player's Handbook (2014); System Reference Document 5.1; 2024 D&D Free Rules; Player's Handbook (2024); System Reference Document 5.2 |  |
 | Scourge Strike |  | 1 | Necromancy | Dungeons & Dragons: World of Warcraft | 5.5e (2024) | no | Dungeons & Dragons: World of Warcraft | includes research source |
 | Scrying |  | 5 | Divination | Player's Handbook (2024) | 5.5e (2024) | yes | Basic Rules (2014); Player's Handbook (2014); System Reference Document 5.1; 2024 D&D Free Rules; Player's Handbook (2024); System Reference Document 5.2 |  |
-| Searing Orb |  | 2 | Evocation | D&D Beyond Drops | 5.5e (2024) | no | D&D Beyond Drops | includes catalog-gap source |
+| Searing Orb |  | 2 | Evocation | D&D Beyond Drops | 5.5e (2024) | no | D&D Beyond Drops |  |
 | Searing Smite |  | 1 | Evocation | Player's Handbook (2024) | 5.5e (2024) | yes | Player's Handbook (2014); 2024 D&D Free Rules; Player's Handbook (2024); System Reference Document 5.2 |  |
 | See Invisibility |  | 2 | Divination | Player's Handbook (2024) | 5.5e (2024) | yes | Basic Rules (2014); Player's Handbook (2014); System Reference Document 5.1; 2024 D&D Free Rules; Player's Handbook (2024); System Reference Document 5.2 |  |
 | Seeming |  | 5 | Illusion | Player's Handbook (2024) | 5.5e (2024) | yes | Basic Rules (2014); Player's Handbook (2014); System Reference Document 5.1; 2024 D&D Free Rules; Player's Handbook (2024); System Reference Document 5.2 |  |
@@ -564,7 +564,7 @@ Printing details are in [`spell-printings.md`](spell-printings.md).
 | Starfall |  | 4 | Evocation | Dungeons & Dragons: World of Warcraft | 5.5e (2024) | no | Dungeons & Dragons: World of Warcraft | includes research source |
 | Starry Wisp |  | Cantrip | Evocation | Player's Handbook (2024) | 5.5e (2024) | yes | 2024 D&D Free Rules; Player's Handbook (2024); System Reference Document 5.2 |  |
 | Steel Wind Strike |  | 5 | Conjuration | Player's Handbook (2024) | 5.5e (2024) | yes | Xanathar's Guide to Everything; Player's Handbook (2024); Ravenloft: The Horrors Within |  |
-| Sticks to Snakes |  | 4 | Transmutation | D&D Beyond Drops | 5.5e (2024) | no | D&D Beyond Drops | includes catalog-gap source |
+| Sticks to Snakes |  | 4 | Transmutation | D&D Beyond Drops | 5.5e (2024) | no | D&D Beyond Drops |  |
 | Stinking Cloud |  | 3 | Conjuration | Player's Handbook (2024) | 5.5e (2024) | yes | Basic Rules (2014); Player's Handbook (2014); System Reference Document 5.1; 2024 D&D Free Rules; Player's Handbook (2024); System Reference Document 5.2 |  |
 | Stone Shape |  | 4 | Transmutation | Player's Handbook (2024) | 5.5e (2024) | yes | Basic Rules (2014); Player's Handbook (2014); System Reference Document 5.1; 2024 D&D Free Rules; Player's Handbook (2024); System Reference Document 5.2 |  |
 | Stoneskin |  | 4 | Transmutation | Player's Handbook (2024) | 5.5e (2024) | yes | Basic Rules (2014); Player's Handbook (2014); System Reference Document 5.1; 2024 D&D Free Rules; Player's Handbook (2024); System Reference Document 5.2 | school differs across printings: Abjuration, Transmutation |
@@ -621,7 +621,7 @@ Printing details are in [`spell-printings.md`](spell-printings.md).
 | Tiny Servant |  | 3 | Transmutation | Xanathar's Guide to Everything | 5e (2014) | no | Xanathar's Guide to Everything |  |
 | Toll the Dead |  | Cantrip | Necromancy | Player's Handbook (2024) | 5.5e (2024) | yes | Xanathar's Guide to Everything; Player's Handbook (2024); World of Warcraft: Icecrown Citadel | includes research source |
 | Tongues |  | 3 | Divination | Player's Handbook (2024) | 5.5e (2024) | yes | Basic Rules (2014); Player's Handbook (2014); System Reference Document 5.1; 2024 D&D Free Rules; Player's Handbook (2024); System Reference Document 5.2 |  |
-| Tortoise Shell |  | 2 | Abjuration | D&D Beyond Drops | 5.5e (2024) | no | D&D Beyond Drops | includes catalog-gap source |
+| Tortoise Shell |  | 2 | Abjuration | D&D Beyond Drops | 5.5e (2024) | no | D&D Beyond Drops |  |
 | Tranquility |  | 6 | Abjuration | Dungeons & Dragons: World of Warcraft | 5.5e (2024) | no | Dungeons & Dragons: World of Warcraft | includes research source |
 | Transfix |  | 7 | Enchantment | Arcana Unleashed | 5.5e (2024) | no | Arcana Unleashed |  |
 | Transmute Rock |  | 5 | Transmutation | Xanathar's Guide to Everything | 5e (2014) | yes | Elemental Evil Player's Companion; Princes of the Apocalypse; Xanathar's Guide to Everything |  |
@@ -642,7 +642,7 @@ Printing details are in [`spell-printings.md`](spell-printings.md).
 | Vision of Elapsing Eons |  | 9 | Illusion | Arcana Unleashed | 5.5e (2024) | no | Arcana Unleashed |  |
 | Vitriolic Sphere |  | 4 | Evocation | Player's Handbook (2024) | 5.5e (2024) | yes | Elemental Evil Player's Companion; Princes of the Apocalypse; Xanathar's Guide to Everything; 2024 D&D Free Rules; Player's Handbook (2024); System Reference Document 5.2 |  |
 | Void Eruption |  | 5 | Necromancy | Dungeons & Dragons: World of Warcraft | 5.5e (2024) | no | Dungeons & Dragons: World of Warcraft | includes research source |
-| Void Star |  | 7 | Necromancy | D&D Beyond Drops | 5.5e (2024) | no | D&D Beyond Drops | includes catalog-gap source |
+| Void Star |  | 7 | Necromancy | D&D Beyond Drops | 5.5e (2024) | no | D&D Beyond Drops |  |
 | Vortex Warp |  | 2 | Conjuration | Strixhaven: A Curriculum of Chaos | 5e (2014) | no | Strixhaven: A Curriculum of Chaos |  |
 | Wail of the Banshee |  | 9 | Necromancy | Arcana Unleashed | 5.5e (2024) | no | Arcana Unleashed |  |
 | Wall of Fire |  | 4 | Evocation | Player's Handbook (2024) | 5.5e (2024) | yes | Basic Rules (2014); Player's Handbook (2014); System Reference Document 5.1; 2024 D&D Free Rules; Player's Handbook (2024); System Reference Document 5.2 |  |
