@@ -15,6 +15,7 @@ Decision (Magnus Vortex, 2026-12-24):
 - Every spell and source in scope must be for D&D Fifth Edition, including 5.5e. The older d20 / D&D 3.x Warcraft RPG books are out.
 - Not 5e spell sources: Candela Obscura and Daggerheart.
 - Out of scope: playtest and unofficial-preview material.
+- Monstrous Compendium Volume 3: Minecraft Creatures is out. (Magnus Vortex, 2026-12-24)
 
 Until a row is marked excluded, assume spells from in-scope publications are in scope. Custom, homebrew, playtest, and unofficial-preview sources stay out.
 
@@ -154,7 +155,7 @@ Record each ruled-out publication here, with the reason and the date of the deci
 | Horde Player's Guide | 2026-12-24 | Older d20 / D&D 3.x Warcraft RPG book. Not Fifth Edition. |
 | World of Warcraft Monster Guide | 2026-12-24 | Older d20 / D&D 3.x Warcraft RPG book. Not Fifth Edition. |
 | World of Warcraft: Dark Factions | 2026-12-24 | Older d20 / D&D 3.x Warcraft RPG book. Not Fifth Edition. |
-| Monstrous Compendium Volume 3: Minecraft Creatures | 2026-12-24 | Partnered licensed product with Minecraft / Microsoft. Official Fifth Edition bestiary, but the in-scope WotC set is non-partnered books, plus the named exceptions. The five stat blocks do not print spell lists. |
+| Monstrous Compendium Volume 3: Minecraft Creatures | 2026-12-24 | Magnus Vortex said this book is out. |
 
 ## Year sources
 
@@ -212,7 +213,8 @@ Years below are the publication years used in the tables. A day is given only wh
 - The inclusion rule above records the 2026-12-24 decisions in [`open-questions.md`](open-questions.md). World of Warcraft sources and Acquisitions Incorporated are included in research and re-evaluated during analysis. After the exhaustive spell list exists, sources can be removed during analysis. Playtest and unofficial-preview material are out of scope.
 - Every spell and source in scope must be for D&D Fifth Edition, including 5.5e. The older d20 / D&D 3.x Warcraft RPG books are excluded. The 2026 Wizards of the Coast World of Warcraft books remain in research.
 - Magic: The Gathering settings published by Wizards of the Coast are treated as official WotC books.
-- On 2026-12-24 research resolved the five previously uncertain titles. Astarion's Book of Hungers, Netheril's Fall, and Lorwyn: First Light are included. D&D Encounters: Deadmines Dungeon is included for research with the other World of Warcraft sources. Monstrous Compendium Volume 3: Minecraft Creatures is excluded as a partnered licensed product.
+- On 2026-12-24 research resolved the five previously uncertain titles. Astarion's Book of Hungers, Netheril's Fall, and Lorwyn: First Light are included. D&D Encounters: Deadmines Dungeon is included for research with the other World of Warcraft sources.
+- Monstrous Compendium Volume 3: Minecraft Creatures is out. Decision: Magnus Vortex, 2026-12-24.
 - Research needs to record whether each spell has been reprinted, because reprints determine legacy versus current.
 - If a spell appears in more than one book, note the printings in [`spell-corpus.md`](spell-corpus.md) rather than duplicating the spell as separate designs unless research shows they differ.
 - Do not copy spell text into this catalog.
