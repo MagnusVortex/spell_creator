@@ -35,6 +35,12 @@ The source rule is official WotC publications. Playtest and unofficial-preview m
 
 - Answer: Magnus Vortex, 2026-12-24. Playtest and unofficial-preview material are out of scope.
 
+### Must every in-scope spell and source be D&D Fifth Edition?
+
+Older Warcraft RPG books used the d20 / D&D 3.x rules. The 2026 World of Warcraft books are Fifth Edition.
+
+- Answer: Magnus Vortex, 2026-12-24. Every spell and source in scope right now must be for D&D Fifth Edition, including 5.5e. The older d20 / D&D 3.x Warcraft RPG books are out.
+
 ## Balance and later tooling
 
 ### What does "balanced" mean for a custom spell?

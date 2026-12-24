@@ -12,6 +12,7 @@ Decision (Magnus Vortex, 2026-12-24):
 - Treated as official even though third-party: early Critical Role books.
 - In scope for research: Tal'Dorei Campaign Setting (2017) and Tal'Dorei Campaign Setting Reborn (2022). These will probably be cut during analysis.
 - In scope for research: World of Warcraft sources and Acquisitions Incorporated. Re-evaluate both during analysis. After the exhaustive spell list exists, sources can be removed during analysis.
+- Every spell and source in scope must be for D&D Fifth Edition, including 5.5e. The older d20 / D&D 3.x Warcraft RPG books are out.
 - Not 5e spell sources: Candela Obscura and Daggerheart.
 - Out of scope: playtest and unofficial-preview material.
 
@@ -125,19 +126,6 @@ These publications are recorded because they may belong in the catalog. They are
 | Lorwyn: First Light | Wizards of the Coast | 2025 | 5.5e (2024) | uncertain | uncertain | Digital D&D Beyond supplement for a Magic: The Gathering setting. Spells not confirmed. |
 | World of Warcraft: Deadmines Dungeon | Wizards of the Coast | 2026 | 5.5e (2024) | uncertain | uncertain | D&D Beyond lists this as a source. The core World of Warcraft book also presents Deadmines as a dungeon chapter. Separate publication status is unsettled. |
 | Monstrous Compendium Volume 3: Minecraft Creatures | Wizards of the Coast | uncertain | 5e (2014) | uncertain | uncertain | Partnership status and spell content were not confirmed. |
-| Warcraft: The Roleplaying Game | Sword & Sorcery Studios | 2003 | d20 / D&D 3.x | uncertain | uncertain | Older licensed Warcraft RPG line, not a 5e WotC book. Whether "World of Warcraft sources" includes this line is unsettled. |
-| Manual of Monsters | Sword & Sorcery Studios | 2003 | d20 / D&D 3.x | uncertain | uncertain | Same older Warcraft RPG line. |
-| Alliance & Horde Compendium | Sword & Sorcery Studios | 2003 | d20 / D&D 3.x | uncertain | uncertain | Same older Warcraft RPG line. |
-| Magic & Mayhem | Sword & Sorcery Studios | 2004 | d20 / D&D 3.x | yes | uncertain | Spell sourcebook for the older Warcraft RPG. Not 5e. |
-| Lands of Conflict | Sword & Sorcery Studios | 2004 | d20 / D&D 3.x | uncertain | uncertain | Same older Warcraft RPG line. |
-| Shadows & Light | Sword & Sorcery Studios | 2004 | d20 / D&D 3.x | uncertain | uncertain | Same older Warcraft RPG line. |
-| World of Warcraft: The Roleplaying Game | Sword & Sorcery Studios | 2005 | d20 / D&D 3.x | uncertain | uncertain | Second-edition core book of the older line. |
-| More Magic and Mayhem | Sword & Sorcery Studios | 2005 | d20 / D&D 3.x | yes | uncertain | Spell sourcebook for the older Warcraft RPG. Not 5e. |
-| Lands of Mystery | Sword & Sorcery Studios | 2006 | d20 / D&D 3.x | uncertain | uncertain | Same older Warcraft RPG line. |
-| Alliance Player's Guide | Sword & Sorcery Studios | 2006 | d20 / D&D 3.x | uncertain | uncertain | Same older Warcraft RPG line. |
-| Horde Player's Guide | Sword & Sorcery Studios | 2006 | d20 / D&D 3.x | uncertain | uncertain | Same older Warcraft RPG line. |
-| World of Warcraft Monster Guide | Sword & Sorcery Studios | 2007 | d20 / D&D 3.x | uncertain | uncertain | Same older Warcraft RPG line. |
-| World of Warcraft: Dark Factions | Sword & Sorcery Studios | 2008 | d20 / D&D 3.x | uncertain | uncertain | Same older Warcraft RPG line. White Wolf fan listing dates this May 2008, with a 2009 heading. |
 
 Other official 5e adventure books exist, including Hoard of the Dragon Queen, The Rise of Tiamat, Out of the Abyss, Curse of Strahd, and later campaigns. They are omitted here unless a contents page or product listing showed spells, or a recorded decision named the book. Omission is not an exclusion.
 
@@ -157,6 +145,19 @@ Record each ruled-out publication here, with the reason and the date of the deci
 | Stranger Things Dungeons & Dragons Starter Set | 2026-12-24 | Partnered licensed product. The in-scope WotC set is non-partnered books, plus the named exceptions. |
 | Stranger Things: Welcome to the Hellfire Club | 2026-12-24 | Partnered licensed product. |
 | Dungeons & Dragons vs. Rick and Morty | 2026-12-24 | Partnered licensed product. |
+| Warcraft: The Roleplaying Game | 2026-12-24 | Older d20 / D&D 3.x Warcraft RPG book. Every in-scope spell and source must be D&D Fifth Edition, including 5.5e. |
+| Manual of Monsters | 2026-12-24 | Older d20 / D&D 3.x Warcraft RPG book. Not Fifth Edition. |
+| Alliance & Horde Compendium | 2026-12-24 | Older d20 / D&D 3.x Warcraft RPG book. Not Fifth Edition. |
+| Magic & Mayhem | 2026-12-24 | Older d20 / D&D 3.x Warcraft RPG book. Not Fifth Edition. |
+| Lands of Conflict | 2026-12-24 | Older d20 / D&D 3.x Warcraft RPG book. Not Fifth Edition. |
+| Shadows & Light | 2026-12-24 | Older d20 / D&D 3.x Warcraft RPG book. Not Fifth Edition. |
+| World of Warcraft: The Roleplaying Game | 2026-12-24 | Older d20 / D&D 3.x Warcraft RPG book. Not Fifth Edition. |
+| More Magic and Mayhem | 2026-12-24 | Older d20 / D&D 3.x Warcraft RPG book. Not Fifth Edition. |
+| Lands of Mystery | 2026-12-24 | Older d20 / D&D 3.x Warcraft RPG book. Not Fifth Edition. |
+| Alliance Player's Guide | 2026-12-24 | Older d20 / D&D 3.x Warcraft RPG book. Not Fifth Edition. |
+| Horde Player's Guide | 2026-12-24 | Older d20 / D&D 3.x Warcraft RPG book. Not Fifth Edition. |
+| World of Warcraft Monster Guide | 2026-12-24 | Older d20 / D&D 3.x Warcraft RPG book. Not Fifth Edition. |
+| World of Warcraft: Dark Factions | 2026-12-24 | Older d20 / D&D 3.x Warcraft RPG book. Not Fifth Edition. |
 
 ## Year sources
 
@@ -210,6 +211,7 @@ Years below are the publication years used in the tables. A day is given only wh
 ## Catalog notes
 
 - The inclusion rule above records the 2026-12-24 decisions in [`open-questions.md`](open-questions.md). World of Warcraft sources and Acquisitions Incorporated are included in research and re-evaluated during analysis. After the exhaustive spell list exists, sources can be removed during analysis. Playtest and unofficial-preview material are out of scope.
+- Every spell and source in scope must be for D&D Fifth Edition, including 5.5e. The older d20 / D&D 3.x Warcraft RPG books are excluded. The 2026 Wizards of the Coast World of Warcraft books remain in research.
 - Magic: The Gathering settings published by Wizards of the Coast are treated as official WotC books.
 - Research needs to record whether each spell has been reprinted, because reprints determine legacy versus current.
 - If a spell appears in more than one book, note the printings in [`spell-corpus.md`](spell-corpus.md) rather than duplicating the spell as separate designs unless research shows they differ.
