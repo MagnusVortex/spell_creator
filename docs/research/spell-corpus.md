@@ -83,9 +83,27 @@ Dungeon Masters: Living Spells Play-Along Pack is in scope. Decision: Magnus Vor
 
 ## Local description cache
 
-Official spell descriptions are cached locally for analysis at `local/spell-description-cache/`. That directory is gitignored. Tracked docs do not contain spell text.
+Official spell details are cached locally for later work at `local/spell-description-cache/`. That directory is gitignored. Tracked docs do not contain spell text.
 
-Cache coverage on 2026-12-24: 702 of 1054 needed name-and-edition descriptions. Sources used: Basic Rules and SRD texts already retrieved, 2024 Free Rules, Elemental Evil Player's Companion, and public D&D Beyond spell pages. 352 descriptions were not cached because the public D&D Beyond page redirected to the marketplace. Those missing descriptions are mostly Player's Handbook exclusives, expansion spells, dunamancy, Drops, and other paid digital spells.
+Structured records are in `local/spell-description-cache/records/`, one file per needed name-and-edition printing. On 2026-12-25, 1054 of 1054 needed printings were checked from official D&D Beyond spell pages in a signed-in session, with an 8-second pause between page loads. All 1054 records have every requested field. A field is stored as present or absent. Absent means the official page left that stat empty.
+
+Fields held in each structured record:
+
+- level
+- casting time
+- range/area
+- components
+- duration
+- school
+- attack/save
+- damage/effect
+- full description
+- available for
+- source
+
+`damage/effect` was absent on 43 of the 1054 official pages. The other requested fields were present on every checked page. Available-for tags on those pages were class tags. No subclass, feat, species, or background tags appeared in the Available For block.
+
+Earlier description-only markdown files remain in the same gitignored cache. 2014 and 2024 printings stay distinct.
 
 ## Gaps and uncertain facts
 
